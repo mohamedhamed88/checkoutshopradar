@@ -1,0 +1,1232 @@
+********************************************************************************
+* DUPLICATOR LITE: Install-Log
+* STEP-0 START @ 03:47:57
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+PACKAGE INFO________ ORIGINAL SERVER                        |CURRENT SERVER
+OS__________________: Linux                                 |Linux
+PHP VERSION_________: 8.2.25                                |8.0.30
+********************************************************************************
+CURRENT SERVER INFO
+PHP_________________: 8.0.30 | SAPI: fpm-fcgi
+PHP MEMORY__________: 4294967296 | SUHOSIN: disabled
+ARCHITECTURE________: 64-bit
+SERVER______________: Apache
+DOC ROOT____________: "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+REQUEST URL_________: "https://checkout.shopradar.app"
+********************************************************************************
+OVERWRITE PARAMS
+ *** FROM PACKAGE
+PARAM SET KEY[blogname]
+********************************************************************************
+MAINTENANCE MODE DISABLE
+INSTALLER INFO
+
+TEMPLATE____________: "base"
+SECURE MODE_________: "none"
+URL PLUGINS_________: https://peaceful-satoshi.85-215-164-154.plesk.page/wp-content/plugins
+VALIDATE ON START___: "normal"
+PATH_NEW____________: "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+URL_NEW_____________: "https://checkout.shopradar.app"
+********************************************************************************
+ARCHIVE INFO
+
+ARCHIVE NAME________: "/var/www/vhosts/checkout.shopradar.app/httpdocs/20241108_hearttoheart_[HASH]_20241108153842_archive.zip"
+ARCHIVE SIZE________: 307.43MB
+CREATED_____________: 2024-11-08 15:38:42
+WP VERSION__________: 6.6.2
+DUP VERSION_________: 1.5.11.1
+LICENSE_____________: Free version
+DB VERSION__________: 10.6.18
+DB FILE SIZE________: 10.63MB
+DB TABLES___________: 62
+DB ROWS_____________: 21101
+URL HOME____________: https://peaceful-satoshi.85-215-164-154.plesk.page
+URL CORE____________: https://peaceful-satoshi.85-215-164-154.plesk.page
+URL CONTENT_________: https://peaceful-satoshi.85-215-164-154.plesk.page/wp-content
+URL UPLOAD__________: https://peaceful-satoshi.85-215-164-154.plesk.page/wp-content/uploads
+URL PLUGINS_________: https://peaceful-satoshi.85-215-164-154.plesk.page/wp-content/plugins
+URL MU PLUGINS______: https://peaceful-satoshi.85-215-164-154.plesk.page/wp-content/mu-plugins
+URL THEMES__________: https://peaceful-satoshi.85-215-164-154.plesk.page/wp-content/themes
+PATH HOME___________: /var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs
+PATH ABS____________: /var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs
+PATH WPCONFIG_______: /var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs
+PATH WPCONTENT______: /var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs/wp-content
+PATH UPLOADS________: /var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs/wp-content/uploads
+PATH PLUGINS________: /var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs/wp-content/plugins
+PATH MUPLUGINS______: /var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs/wp-content/mu-plugins
+PATH THEMES_________: /var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs/wp-content/themes
+
+SUBSITES
+SUBSITE [ID:   1] "peaceful-satoshi.85-215-164-154.plesk.page/"
+
+PLUGINS
+PLUGIN [SLUG:akismet/akismet.php                               ][ON:false]  Akismet Anti-spam: Spam Protection
+PLUGIN [SLUG:code-snippets/code-snippets.php                   ][ON:false]  Code Snippets
+PLUGIN [SLUG:colissimo-shipping-methods-for-woocommerce/index.php][ON:true ]  Colissimo shipping methods for WooCommerce
+PLUGIN [SLUG:duplicator/duplicator.php                         ][ON:true ]  Duplicator
+PLUGIN [SLUG:elementor/elementor.php                           ][ON:true ]  Elementor
+PLUGIN [SLUG:hello.php                                         ][ON:false]  Hello Dolly
+PLUGIN [SLUG:loco-translate/loco.php                           ][ON:true ]  Loco Translate
+PLUGIN [SLUG:so-css/so-css.php                                 ][ON:true ]  SiteOrigin CSS
+PLUGIN [SLUG:woocommerce/woocommerce.php                       ][ON:true ]  WooCommerce
+PLUGIN [SLUG:woocommerce-gateway-stripe/woocommerce-gateway-stripe.php][ON:true ]  WooCommerce Stripe Gateway
+PLUGIN [SLUG:wpforms-lite/wpforms.php                          ][ON:true ]  WPForms Lite
+PLUGIN [SLUG:wp-mail-smtp/wp_mail_smtp.php                     ][ON:true ]  WP Mail SMTP
+PLUGIN [SLUG:wp-rest-api-controller/wp-rest-api-controller.php ][ON:true ]  WP REST API Controller
+PLUGIN [SLUG:maintenance.php                                   ][ON:false]  maintenance.php
+
+********************************************************************************
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/ctrls/ctrl.base.php:227][DELTA:   0.08541]  MESSAGE:END RENDER PAGE
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [sparam_s1] START
+AJAX ACTION [sparam_s1] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+STEP ACTION: "on-validate"
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/ctrls/ctrl.base.php:227][DELTA:   0.08277]  MESSAGE:END RENDER PAGE
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [validate] START
+START TEST "Archive Check" [CLASS: DUPX_Validation_test_archive_check]
+LOG-TIME[DELTA:   0.00016]  MESSAGE:TEST "Archive Check" RESULT: passed
+
+START TEST "Duplicator importer version" [CLASS: DUPX_Validation_test_importer_version]
+LOG-TIME[DELTA:   0.00003]  MESSAGE:TEST "Duplicator importer version" RESULT: skip
+
+START TEST "Overwrite Install" [CLASS: DUPX_Validation_test_owrinstall]
+LOG-TIME[DELTA:   0.00005]  MESSAGE:TEST "Overwrite Install" RESULT: skip
+
+START TEST "Recovery Point" [CLASS: DUPX_Validation_test_recovery]
+LOG-TIME[DELTA:   0.00005]  MESSAGE:TEST "Recovery Point" RESULT: skip
+
+START TEST "Package is Importable" [CLASS: DUPX_Validation_test_importable]
+LOG-TIME[DELTA:   0.00007]  MESSAGE:TEST "Package is Importable" RESULT: skip
+
+START TEST "REST API test" [CLASS: DUPX_Validation_test_rest_api]
+LOG-TIME[DELTA:   0.00004]  MESSAGE:TEST "REST API test" RESULT: skip
+
+START TEST "Manual extraction detected" [CLASS: DUPX_Validation_test_manual_extraction]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "Manual extraction detected" RESULT: good
+
+START TEST "Database Only" [CLASS: DUPX_Validation_test_dbonly_iswordpress]
+LOG-TIME[DELTA:   0.00005]  MESSAGE:TEST "Database Only" RESULT: skip
+
+START TEST "Package Age" [CLASS: DUPX_Validation_test_package_age]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "Package Age" RESULT: good
+
+START TEST "Package Size" [CLASS: DUPX_Validation_test_package_size]
+LOG-TIME[DELTA:   0.00024]  MESSAGE:TEST "Package Size" RESULT: good
+
+START TEST "Replace PATHs in database" [CLASS: DUPX_Validation_test_replace_paths]
+LOG-TIME[DELTA:   0.00005]  MESSAGE:TEST "Replace PATHs in database" RESULT: skip
+
+START TEST "Managed hosting supported" [CLASS: DUPX_Validation_test_managed_supported]
+LOG-TIME[DELTA:   0.00049]  MESSAGE:TEST "Managed hosting supported" RESULT: skip
+
+START TEST "Siteground" [CLASS: DUPX_Validation_test_siteground]
+LOG-TIME[DELTA:   0.00028]  MESSAGE:TEST "Siteground" RESULT: skip
+
+START TEST "Addon Sites" [CLASS: DUPX_Validation_test_addon_sites]
+--------------------------------------
+PATHS MAPPING : "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+--------------------------------------
+LOG-TIME[DELTA:   0.17114]  MESSAGE:TEST "Addon Sites" RESULT: good
+
+START TEST "Wordfence" [CLASS: DUPX_Validation_test_wordfence]
+LOG-TIME[DELTA:   0.00108]  MESSAGE:TEST "Wordfence" RESULT: good
+
+START TEST "Table prefix of managed hosting" [CLASS: DUPX_Validation_test_managed_tprefix]
+LOG-TIME[DELTA:   0.00034]  MESSAGE:TEST "Table prefix of managed hosting" RESULT: skip
+
+START TEST "PHP Version Mismatch" [CLASS: DUPX_Validation_test_php_version]
+LOG-TIME[DELTA:   0.00003]  MESSAGE:TEST "PHP Version Mismatch" RESULT: good
+
+START TEST "PHP Open Base" [CLASS: DUPX_Validation_test_open_basedir]
+LOG-TIME[DELTA:   0.00005]  MESSAGE:TEST "PHP Open Base" RESULT: good
+
+START TEST "PHP Memory Limit" [CLASS: DUPX_Validation_test_memory_limit]
+LOG-TIME[DELTA:   0.00005]  MESSAGE:TEST "PHP Memory Limit" RESULT: good
+
+START TEST "PHP Extensions" [CLASS: DUPX_Validation_test_extensions]
+LOG-TIME[DELTA:   0.00003]  MESSAGE:TEST "PHP Extensions" RESULT: good
+
+START TEST "PHP Mysqli" [CLASS: DUPX_Validation_test_mysql_connect]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "PHP Mysqli" RESULT: passed
+
+START TEST "PHP Tokenizer" [CLASS: DUPX_Validation_test_tokenizer]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "PHP Tokenizer" RESULT: passed
+
+START TEST "PHP Timeout" [CLASS: DUPX_Validation_test_timeout]
+LOG-TIME[DELTA:   0.00003]  MESSAGE:TEST "PHP Timeout" RESULT: good
+
+START TEST "Disk Space" [CLASS: DUPX_Validation_test_disk_space]
+LOG-TIME[DELTA:   0.03731]  MESSAGE:TEST "Disk Space" RESULT: good
+
+START TEST "Permissions: General" [CLASS: DUPX_Validation_test_iswritable]
+LOG-TIME[DELTA:   0.22003]  MESSAGE:TEST "Permissions: General" RESULT: passed
+
+START TEST "Permissions: Configs Files " [CLASS: DUPX_Validation_test_iswritable_configs]
+LOG-TIME[DELTA:   0.00067]  MESSAGE:TEST "Permissions: Configs Files " RESULT: passed
+
+START TEST "Host Name" [CLASS: DUPX_Validation_test_db_host_name]
+LOG-TIME[DELTA:   0.00012]  MESSAGE:TEST "Host Name" RESULT: passed
+
+START TEST "Host Connection" [CLASS: DUPX_Validation_test_db_connection]
+LOG-TIME[DELTA:   0.00042]  MESSAGE:TEST "Host Connection" RESULT: passed
+
+START TEST "Database Version" [CLASS: DUPX_Validation_test_db_version]
+LOG-TIME[DELTA:   0.00252]  MESSAGE:TEST "Database Version" RESULT: passed
+
+START TEST "Create New Database" [CLASS: DUPX_Validation_test_db_create]
+LOG-TIME[DELTA:   0.00005]  MESSAGE:TEST "Create New Database" RESULT: skip
+
+START TEST "Database Engine Support" [CLASS: DUPX_Validation_test_db_supported_engine]
+LOG-TIME[DELTA:   0.00382]  MESSAGE:TEST "Database Engine Support" RESULT: passed
+
+START TEST "Database GTID Mode" [CLASS: DUPX_Validation_test_db_gtid_mode]
+LOG-TIME[DELTA:   0.00080]  MESSAGE:TEST "Database GTID Mode" RESULT: passed
+
+START TEST "Privileges: User Visibility" [CLASS: DUPX_Validation_test_db_visibility]
+LOG-TIME[DELTA:   0.00012]  MESSAGE:TEST "Privileges: User Visibility" RESULT: passed
+
+START TEST "Manual Table Check" [CLASS: DUPX_Validation_test_db_manual_tabels_count]
+LOG-TIME[DELTA:   0.00003]  MESSAGE:TEST "Manual Table Check" RESULT: skip
+
+START TEST "Multiple WordPress Installs" [CLASS: DUPX_Validation_test_db_multiple_wp_installs]
+LOG-TIME[DELTA:   0.00049]  MESSAGE:TEST "Multiple WordPress Installs" RESULT: passed
+
+START TEST "Privileges: User Resources" [CLASS: DUPX_Validation_test_db_user_resources]
+DB QUERY [ERROR][/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/classes/database/class.db.php:645] MSG: SELECT command denied to user 'aicha'@'localhost' for table `mysql`.`user`
+	SQL: SELECT max_questions, max_updates, max_connections FROM mysql.user WHERE user = 'aicha' AND host = 'localhost'
+TRACE[1] CLASS___: DUPX_DB::mysqli_query      FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/classes/validation/class.validation.database.service.php[763]
+TRACE[2] CLASS___: DUPX_Validation_database_service->getUserResources FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/classes/validation/database-tests/class.validation.test.db.user.resources.php[28]
+TRACE[3] CLASS___: DUPX_Validation_test_db_user_resources->runTest FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/classes/validation/class.validation.abstract.item.php[46]
+TRACE[4] CLASS___: DUPX_Validation_abstract_item->test FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/classes/validation/class.validation.manager.php[232]
+TRACE[5] CLASS___: DUPX_Validation_manager->runTests FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/classes/validation/class.validation.manager.php[205]
+TRACE[6] CLASS___: DUPX_Validation_manager->getValidateData FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/ctrls/classes/class.ctrl.ajax.php[173]
+TRACE[7] CLASS___: DUPX_Ctrl_ajax::actions    FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/ctrls/classes/class.ctrl.ajax.php[95]
+TRACE[8] CLASS___: DUPX_Ctrl_ajax::controller FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/main.installer.php[60]
+
+LOG-TIME[DELTA:   0.00041]  MESSAGE:TEST "Privileges: User Resources" RESULT: passed
+
+START TEST "Privileges: User Table Access" [CLASS: DUPX_Validation_test_db_user_perms]
+LOG-TIME[DELTA:   0.06028]  MESSAGE:TEST "Privileges: User Table Access" RESULT: passed
+
+START TEST "Privileges: 'Show Variables' Query" [CLASS: DUPX_Validation_test_db_custom_queries]
+LOG-TIME[DELTA:   0.00092]  MESSAGE:TEST "Privileges: 'Show Variables' Query" RESULT: passed
+
+START TEST "Source Database Triggers" [CLASS: DUPX_Validation_test_db_triggers]
+LOG-TIME[DELTA:   0.00008]  MESSAGE:TEST "Source Database Triggers" RESULT: passed
+
+START TEST "Character Set and Collation Support" [CLASS: DUPX_Validation_test_db_supported_default_charset]
+LOG-TIME[DELTA:   0.00139]  MESSAGE:TEST "Character Set and Collation Support" RESULT: soft warning
+
+START TEST "Character Set and  Collation Capability" [CLASS: DUPX_Validation_test_db_supported_charset]
+LOG-TIME[DELTA:   0.00015]  MESSAGE:TEST "Character Set and  Collation Capability" RESULT: passed
+
+START TEST "Tables Case Sensitivity" [CLASS: DUPX_Validation_test_db_case_sensitive_tables]
+LOG-TIME[DELTA:   0.00218]  MESSAGE:TEST "Tables Case Sensitivity" RESULT: passed
+
+START TEST "Tables Flagged for Removal or Backup" [CLASS: DUPX_Validation_test_db_affected_tables]
+LOG-TIME[DELTA:   0.00046]  MESSAGE:TEST "Tables Flagged for Removal or Backup" RESULT: passed
+
+START TEST "Prefix too long" [CLASS: DUPX_Validation_test_db_prefix_too_long]
+LOG-TIME[DELTA:   0.00023]  MESSAGE:TEST "Prefix too long" RESULT: passed
+
+START TEST "Database cleanup" [CLASS: DUPX_Validation_test_db_cleanup]
+LOG-TIME[DELTA:   0.00002]  MESSAGE:TEST "Database cleanup" RESULT: skip
+
+
+CTRL PARAMS AFTER VALIDATION
+DEFAULT DB_CHARSET [utf8] isn't valid, update DB_CHARSET to utf8mb3 and DB_COLLATE set empty
+AJAX ACTION [validate] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [proceed_confirm_dialog] START
+AJAX ACTION [proceed_confirm_dialog] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [sparam_s1] START
+AJAX ACTION [sparam_s1] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+INITIALIZE FILTERS
+--------------------------------------
+PATHS MAPPING : "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+--------------------------------------
+********************************************************************************
+* DUPLICATOR LITE: Install-Log
+* STEP-1 START @ 03:48:20
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+USER INPUTS
+INSTALL TYPE________: single site
+BLOG NAME___________: "Heart To Heart"
+HOME URL NEW________: "https://checkout.shopradar.app"
+SITE URL NEW________: "https://checkout.shopradar.app"
+CONTENT URL NEW_____: "https://checkout.shopradar.app/wp-content"
+UPLOAD URL NEW______: "https://checkout.shopradar.app/wp-content/uploads"
+PLUGINS URL NEW_____: "https://checkout.shopradar.app/wp-content/plugins"
+MUPLUGINS URL NEW___: "https://checkout.shopradar.app/wp-content/mu-plugins"
+HOME PATH NEW_______: "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+SITE PATH NEW_______: "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+CONTENT PATH NEW____: "/var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content"
+UPLOAD PATH NEW_____: "/var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/uploads"
+PLUGINS PATH NEW____: "/var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins"
+MUPLUGINS PATH NEW__: "/var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/mu-plugins"
+ARCHIVE ACTION______: "donothing"
+SKIP WP FILES_______: "none"
+ARCHIVE ENGINE______: "ziparchivechunking"
+SET DIR PERMS_______: true
+DIR PERMS VALUE_____: 0755
+SET FILE PERMS______: true
+FILE PERMS VALUE____: 0644
+SAFE MODE___________: 0
+LOGGING_____________: 1
+ZIP THROTTLING______: false
+WP CONFIG___________: "modify"
+HTACCESS CONFIG_____: "new"
+OTHER CONFIG________: "new"
+FILE TIME___________: "current"
+********************************************************************************
+
+REMOVE FILTERS
+	DIR : "/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer"
+	FILE: "/var/www/vhosts/checkout.shopradar.app/httpdocs/20241108_hearttoheart_[HASH]_20241108153842_installer-backup.php"
+	FILE: "/var/www/vhosts/checkout.shopradar.app/httpdocs/20241108_hearttoheart_[HASH]_20241108153842_archive.zip"
+	FILE: "/var/www/vhosts/checkout.shopradar.app/httpdocs/installer.php"
+	FILE: "/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer-bootlog__7d407db-08153842.txt"
+EXTRACTION FILTERS
+	DIR : "dup-installer"
+	FILE: "20241108_hearttoheart_[HASH]_20241108153842_installer-backup.php"
+--------------------------------------
+
+
+EXTRACTION: ZIP CHUNKING >>> START
+MAINTENANCE MODE ENABLE
+BEFORE EXTRACION ACTIONS
+
+*** RESET CONFIG FILES IN CURRENT HOSTING >>> START
+
+*** RESET CONFIG FILES IN CURRENT HOSTING >>> END
+MAINTENANCE MODE ENABLE
+
+*** CREATE FOLDER AND PERMISSION PREPARE
+FOLDER PREPARE DONE
+ARCHIVE OFFSET 0
+CHUNK COMPLETE - RUNTIME: 5.0076 sec. - Files processed: 2,651 of 17,739
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 2651
+--------------------------------------
+PATHS MAPPING : "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0240 sec. - Files processed: 5,332 of 17,739
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 5332
+--------------------------------------
+PATHS MAPPING : "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0105 sec. - Files processed: 6,641 of 17,739
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 6641
+--------------------------------------
+PATHS MAPPING : "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0089 sec. - Files processed: 9,199 of 17,739
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 9199
+--------------------------------------
+PATHS MAPPING : "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0105 sec. - Files processed: 11,555 of 17,739
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 11555
+--------------------------------------
+PATHS MAPPING : "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0161 sec. - Files processed: 14,253 of 17,739
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 14253
+--------------------------------------
+PATHS MAPPING : "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+--------------------------------------
+CHUNK COMPLETE - RUNTIME: 5.0236 sec. - Files processed: 16,966 of 17,739
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [extract] START
+MAINTENANCE MODE ENABLE
+ARCHIVE OFFSET 16966
+--------------------------------------
+PATHS MAPPING : "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+--------------------------------------
+FILE EXTRACTION: done processing last file in list of 18346
+
+EXTRACTION: ZIP CHUNKING >>> DONE
+
+EXTRACTION COMPLETE @ 03:48:58 - RUNTIME: 37.9959 sec. - Files processed: 17,739 of 17,739
+AJAX ACTION [extract] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [dbinstall] START
+ADD PREFIX META MAP ID 0 4wThlGx_
+
+
+
+********************************************************************************
+* DUPLICATOR LITE: INSTALL-LOG
+* STEP-2 START @ 03:48:58
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+USER INPUTS
+DB ENGINE___________: "chunk"
+VIEW MODE___________: "basic"
+DB ACTION___________: "empty"
+DB HOST_____________: "**OBSCURED**"
+DB NAME_____________: "**OBSCURED**"
+DB PASS_____________: "**OBSCURED**"
+DB PORT_____________: "**OBSCURED**"
+USER MODE___________: "overwrite"
+TABLE PREFIX________: "4wThlGx_"
+MYSQL MODE__________: "DEFAULT"
+MYSQL MODE OPTS_____: ""
+CHARSET_____________: "utf8mb3"
+COLLATE_____________: ""
+CUNKING_____________: true
+VIEW CREATION_______: true
+STORED PROCEDURE____: true
+FUNCTIONS___________: true
+REMOVE DEFINER______: false
+SPLIT CREATES_______: true
+--------------------------------------
+TABLES
+--------------------------------------
+TABLE "4wThlGx_actionscheduler_actions"_________________[ROWS:     165] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_actionscheduler_actions]
+TABLE "4wThlGx_actionscheduler_claims"__________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_actionscheduler_claims]
+TABLE "4wThlGx_actionscheduler_groups"__________________[ROWS:       7] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_actionscheduler_groups]
+TABLE "4wThlGx_actionscheduler_logs"____________________[ROWS:     483] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_actionscheduler_logs]
+TABLE "4wThlGx_commentmeta"_____________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_commentmeta]
+TABLE "4wThlGx_comments"________________________________[ROWS:     192] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_comments]
+TABLE "4wThlGx_duplicator_packages"_____________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_duplicator_packages]
+TABLE "4wThlGx_e_events"________________________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_e_events]
+TABLE "4wThlGx_links"___________________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_links]
+TABLE "4wThlGx_lpc_bordereau"___________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_lpc_bordereau]
+TABLE "4wThlGx_lpc_inward_label"________________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_lpc_inward_label]
+TABLE "4wThlGx_lpc_outward_label"_______________________[ROWS:       2] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_lpc_outward_label]
+TABLE "4wThlGx_options"_________________________________[ROWS:     627] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_options]
+TABLE "4wThlGx_postmeta"________________________________[ROWS:    6770] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_postmeta]
+TABLE "4wThlGx_posts"___________________________________[ROWS:    1015] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_posts]
+TABLE "4wThlGx_snippets"________________________________[ROWS:       6] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_snippets]
+TABLE "4wThlGx_termmeta"________________________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_termmeta]
+TABLE "4wThlGx_terms"___________________________________[ROWS:      17] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_terms]
+TABLE "4wThlGx_term_relationships"______________________[ROWS:     628] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_term_relationships]
+TABLE "4wThlGx_term_taxonomy"___________________________[ROWS:      17] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_term_taxonomy]
+TABLE "4wThlGx_usermeta"________________________________[ROWS:     113] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_usermeta]
+TABLE "4wThlGx_users"___________________________________[ROWS:       3] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_users]
+TABLE "4wThlGx_wc_admin_notes"__________________________[ROWS:      70] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_admin_notes]
+TABLE "4wThlGx_wc_admin_note_actions"___________________[ROWS:      97] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_admin_note_actions]
+TABLE "4wThlGx_wc_category_lookup"______________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_category_lookup]
+TABLE "4wThlGx_wc_customer_lookup"______________________[ROWS:     126] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_customer_lookup]
+TABLE "4wThlGx_wc_download_log"_________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_download_log]
+TABLE "4wThlGx_wc_orders"_______________________________[ROWS:     375] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_orders]
+TABLE "4wThlGx_wc_orders_meta"__________________________[ROWS:    2024] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_orders_meta]
+TABLE "4wThlGx_wc_order_addresses"______________________[ROWS:     489] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_order_addresses]
+TABLE "4wThlGx_wc_order_coupon_lookup"__________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_order_coupon_lookup]
+TABLE "4wThlGx_wc_order_operational_data"_______________[ROWS:     375] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_order_operational_data]
+TABLE "4wThlGx_wc_order_product_lookup"_________________[ROWS:     511] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_order_product_lookup]
+TABLE "4wThlGx_wc_order_stats"__________________________[ROWS:     354] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_order_stats]
+TABLE "4wThlGx_wc_order_tax_lookup"_____________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_order_tax_lookup]
+TABLE "4wThlGx_wc_product_attributes_lookup"____________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_product_attributes_lookup]
+TABLE "4wThlGx_wc_product_download_directories"_________[ROWS:       2] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_product_download_directories]
+TABLE "4wThlGx_wc_product_meta_lookup"__________________[ROWS:     313] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_product_meta_lookup]
+TABLE "4wThlGx_wc_rate_limits"__________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_rate_limits]
+TABLE "4wThlGx_wc_reserved_stock"_______________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_reserved_stock]
+TABLE "4wThlGx_wc_tax_rate_classes"_____________________[ROWS:       2] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_tax_rate_classes]
+TABLE "4wThlGx_wc_webhooks"_____________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wc_webhooks]
+TABLE "4wThlGx_woocommerce_api_keys"____________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_api_keys]
+TABLE "4wThlGx_woocommerce_attribute_taxonomies"________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_attribute_taxonomies]
+TABLE "4wThlGx_woocommerce_downloadable_product_permissions"[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_downloadable_product_permissions]
+TABLE "4wThlGx_woocommerce_log"_________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_log]
+TABLE "4wThlGx_woocommerce_order_itemmeta"______________[ROWS:    5702] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_order_itemmeta]
+TABLE "4wThlGx_woocommerce_order_items"_________________[ROWS:     730] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_order_items]
+TABLE "4wThlGx_woocommerce_payment_tokenmeta"___________[ROWS:       4] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_payment_tokenmeta]
+TABLE "4wThlGx_woocommerce_payment_tokens"______________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_payment_tokens]
+TABLE "4wThlGx_woocommerce_sessions"____________________[ROWS:       2] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_sessions]
+TABLE "4wThlGx_woocommerce_shipping_zones"______________[ROWS:      11] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_shipping_zones]
+TABLE "4wThlGx_woocommerce_shipping_zone_locations"_____[ROWS:     248] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_shipping_zone_locations]
+TABLE "4wThlGx_woocommerce_shipping_zone_methods"_______[ROWS:      28] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_shipping_zone_methods]
+TABLE "4wThlGx_woocommerce_tax_rates"___________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_tax_rates]
+TABLE "4wThlGx_woocommerce_tax_rate_locations"__________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_woocommerce_tax_rate_locations]
+TABLE "4wThlGx_wpforms_logs"____________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wpforms_logs]
+TABLE "4wThlGx_wpforms_payments"________________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wpforms_payments]
+TABLE "4wThlGx_wpforms_payment_meta"____________________[ROWS:       0] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wpforms_payment_meta]
+TABLE "4wThlGx_wpforms_tasks_meta"______________________[ROWS:       2] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wpforms_tasks_meta]
+TABLE "4wThlGx_wpmailsmtp_debug_events"_________________[ROWS:       8] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wpmailsmtp_debug_events]
+TABLE "4wThlGx_wpmailsmtp_tasks_meta"___________________[ROWS:       1] [EXTRACT|REPLACE] [INST NAME: 4wThlGx_wpmailsmtp_tasks_meta]
+********************************************************************************
+
+DATABASE ERROR: mysqli_set_charset "utf8mb3" MSG: Invalid character set was provided
+DATABASE ERROR: mysqli_set_charset "utf8mb3" MSG: Invalid character set was provided
+--------------------------------------
+DATABASE-ENVIRONMENT
+--------------------------------------
+MYSQL VERSION:	This Server: 10.6.18 -- Build Server: 10.6.18
+FILE SIZE:	dup-database__[HASH].sql (5.04MB)
+TIMEOUT:	5000
+MAXPACK:	16777216
+SQLMODE-GLOBAL:	ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+SQLMODE-SESSION:NO_AUTO_VALUE_ON_ZERO
+DROP ALL TABLES
+--------------------------------------
+DATABASE RESULTS
+--------------------------------------
+QUERY FIXES
+GLOBAL RULES ADDED: PROC AND VIEWS
+
+QUERY FIXES GLOBAL RULES
+	SEARCH  => /^(\s*(?:\/\*!\d+\s)?\s*(?:CREATE.+)?DEFINER\s*=)([^\*\s]+)(.*)$/m
+	REPLACE => $1`aicha`@`localhost`$3
+
+	SEARCH  => /^(\s*CREATE.+(?:PROCEDURE|FUNCTION)[\s\S]*)(BEGIN)([\s\S]*)$/
+	REPLACE => $1SQL SECURITY INVOKER
+$2$3
+
+--------------------------------------
+** DATABASE CHUNK install start
+--------------------------------------
+DATABASE CHUNK SEEK POSITION: 0
+DATABASE ERROR: mysqli_set_charset "utf8mb3" MSG: Invalid character set was provided
+Auto Commit set to false successfully
+NO TABLE TO SKIP
+Auto Commit set to true successfully
+--------------------------------------
+** DATABASE CHUNK install end
+--------------------------------------
+ERRORS FOUND:	0
+DROPPED TABLES:	0
+RENAMED TABLES:	0
+QUERIES RAN:	552
+
+TABLES ROWS IN DATABASE AFTER EXTRACTION
+
+TABLE "4wThlGx_actionscheduler_actions"_________________[ROWS:   165]
+TABLE "4wThlGx_actionscheduler_claims"__________________[ROWS:     0]
+TABLE "4wThlGx_actionscheduler_groups"__________________[ROWS:     7]
+TABLE "4wThlGx_actionscheduler_logs"____________________[ROWS:   483]
+TABLE "4wThlGx_commentmeta"_____________________________[ROWS:     0]
+TABLE "4wThlGx_comments"________________________________[ROWS:   192]
+TABLE "4wThlGx_duplicator_packages"_____________________[ROWS:     1]
+TABLE "4wThlGx_e_events"________________________________[ROWS:     1]
+TABLE "4wThlGx_links"___________________________________[ROWS:     0]
+TABLE "4wThlGx_lpc_bordereau"___________________________[ROWS:     0]
+TABLE "4wThlGx_lpc_inward_label"________________________[ROWS:     1]
+TABLE "4wThlGx_lpc_outward_label"_______________________[ROWS:     2]
+TABLE "4wThlGx_options"_________________________________[ROWS:   627]
+TABLE "4wThlGx_postmeta"________________________________[ROWS:  6770]
+TABLE "4wThlGx_posts"___________________________________[ROWS:  1015]
+TABLE "4wThlGx_snippets"________________________________[ROWS:     6]
+TABLE "4wThlGx_term_relationships"______________________[ROWS:   628]
+TABLE "4wThlGx_term_taxonomy"___________________________[ROWS:    17]
+TABLE "4wThlGx_termmeta"________________________________[ROWS:     1]
+TABLE "4wThlGx_terms"___________________________________[ROWS:    17]
+TABLE "4wThlGx_usermeta"________________________________[ROWS:   113]
+TABLE "4wThlGx_users"___________________________________[ROWS:     3]
+TABLE "4wThlGx_wc_admin_note_actions"___________________[ROWS:    97]
+TABLE "4wThlGx_wc_admin_notes"__________________________[ROWS:    70]
+TABLE "4wThlGx_wc_category_lookup"______________________[ROWS:     1]
+TABLE "4wThlGx_wc_customer_lookup"______________________[ROWS:   126]
+TABLE "4wThlGx_wc_download_log"_________________________[ROWS:     0]
+TABLE "4wThlGx_wc_order_addresses"______________________[ROWS:   489]
+TABLE "4wThlGx_wc_order_coupon_lookup"__________________[ROWS:     0]
+TABLE "4wThlGx_wc_order_operational_data"_______________[ROWS:   375]
+TABLE "4wThlGx_wc_order_product_lookup"_________________[ROWS:   511]
+TABLE "4wThlGx_wc_order_stats"__________________________[ROWS:   354]
+TABLE "4wThlGx_wc_order_tax_lookup"_____________________[ROWS:     0]
+TABLE "4wThlGx_wc_orders"_______________________________[ROWS:   375]
+TABLE "4wThlGx_wc_orders_meta"__________________________[ROWS:  2024]
+TABLE "4wThlGx_wc_product_attributes_lookup"____________[ROWS:     0]
+TABLE "4wThlGx_wc_product_download_directories"_________[ROWS:     2]
+TABLE "4wThlGx_wc_product_meta_lookup"__________________[ROWS:   313]
+TABLE "4wThlGx_wc_rate_limits"__________________________[ROWS:     0]
+TABLE "4wThlGx_wc_reserved_stock"_______________________[ROWS:     0]
+TABLE "4wThlGx_wc_tax_rate_classes"_____________________[ROWS:     2]
+TABLE "4wThlGx_wc_webhooks"_____________________________[ROWS:     0]
+TABLE "4wThlGx_woocommerce_api_keys"____________________[ROWS:     1]
+TABLE "4wThlGx_woocommerce_attribute_taxonomies"________[ROWS:     0]
+TABLE "4wThlGx_woocommerce_downloadable_product_permissions"[ROWS:     0]
+TABLE "4wThlGx_woocommerce_log"_________________________[ROWS:     0]
+TABLE "4wThlGx_woocommerce_order_itemmeta"______________[ROWS:  5702]
+TABLE "4wThlGx_woocommerce_order_items"_________________[ROWS:   730]
+TABLE "4wThlGx_woocommerce_payment_tokenmeta"___________[ROWS:     4]
+TABLE "4wThlGx_woocommerce_payment_tokens"______________[ROWS:     1]
+TABLE "4wThlGx_woocommerce_sessions"____________________[ROWS:     2]
+TABLE "4wThlGx_woocommerce_shipping_zone_locations"_____[ROWS:   248]
+TABLE "4wThlGx_woocommerce_shipping_zone_methods"_______[ROWS:    28]
+TABLE "4wThlGx_woocommerce_shipping_zones"______________[ROWS:    11]
+TABLE "4wThlGx_woocommerce_tax_rate_locations"__________[ROWS:     0]
+TABLE "4wThlGx_woocommerce_tax_rates"___________________[ROWS:     0]
+TABLE "4wThlGx_wpforms_logs"____________________________[ROWS:     0]
+TABLE "4wThlGx_wpforms_payment_meta"____________________[ROWS:     0]
+TABLE "4wThlGx_wpforms_payments"________________________[ROWS:     0]
+TABLE "4wThlGx_wpforms_tasks_meta"______________________[ROWS:     2]
+TABLE "4wThlGx_wpmailsmtp_debug_events"_________________[ROWS:     8]
+TABLE "4wThlGx_wpmailsmtp_tasks_meta"___________________[ROWS:     1]
+
+INSERT DATA RUNTIME: 2.2591 sec.
+STEP-2 COMPLETE @ 03:49:01 - RUNTIME: 2.2592 sec.
+AJAX ACTION [dbinstall] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [webupdate] START
+
+====================================
+SET SEARCH AND REPLACE LIST INSTALL TYPE single site
+====================================
+SEARCH ITEM[T:path |P:12] SEARCH: /var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs REPLACE: /var/www/vhosts/checkout.shopradar.app/httpdocs [SCOPE: ALL]
+SEARCH ITEM[T:urlnd|P:12] SEARCH: https://peaceful-satoshi.85-215-164-154.plesk.page REPLACE: https://checkout.shopradar.app [SCOPE: ALL]
+CHUNK LOAD DATA: IS NULL 
+CHUNK ACTION: CURRENT [start][][]
+DATABASE ERROR: mysqli_set_charset "utf8mb3" MSG: Invalid character set was provided
+
+
+********************************************************************************
+DUPLICATOR LITE: INSTALL-LOG
+STEP-3 START @ 03:49:01
+NOTICE: Do NOT post to public sites or forums
+********************************************************************************
+CHARSET SERVER:	"utf8mb4"
+CHARSET CLIENT:	"utf8mb4"
+********************************************************************************
+OPTIONS:
+SKIP PATH REPLACE_____: false
+DISALLOW_FILE_EDIT____: [value = ], [inWpConfig = ]
+DISALLOW_FILE_MODS____: [value = ], [inWpConfig = ]
+AUTOSAVE_INTERVAL_____: [value = 60], [inWpConfig = ]
+WP_POST_REVISIONS_____: [value = 1], [inWpConfig = ]
+FORCE_SSL_ADMIN_______: [value = 1], [inWpConfig = ]
+WP_AUTO_UPDATE_CORE___: [value = false], [inWpConfig = ]
+WP_CACHE______________: [value = ], [inWpConfig = ]
+WPCACHEHOME___________: [value = /], [inWpConfig = ]
+WP_DEBUG______________: [value = 1], [inWpConfig = 1]
+WP_DEBUG_LOG__________: [value = 1], [inWpConfig = 1]
+WP_DEBUG_DISPLAY______: [value = 1], [inWpConfig = 1]
+WP_DISABLE_FATAL_ERROR_HANDLER: [value = ], [inWpConfig = ]
+SCRIPT_DEBUG__________: [value = ], [inWpConfig = ]
+CONCATENATE_SCRIPTS___: [value = ], [inWpConfig = ]
+SAVEQUERIES___________: [value = ], [inWpConfig = ]
+ALTERNATE_WP_CRON_____: [value = ], [inWpConfig = ]
+DISABLE_WP_CRON_______: [value = ], [inWpConfig = ]
+WP_CRON_LOCK_TIMEOUT__: [value = 60], [inWpConfig = ]
+COOKIE_DOMAIN_________: [value = ], [inWpConfig = ]
+WP_MEMORY_LIMIT_______: [value = 40M], [inWpConfig = ]
+WP_MAX_MEMORY_LIMIT___: [value = 528M], [inWpConfig = ]
+WP_TEMP_DIR___________: [value = ], [inWpConfig = ]
+********************************************************************************
+
+********************************************************************************
+CHUNK PARAMS:
+maxIteration__________: 0
+timeOut_______________: 5000
+throttling____________: 2
+rowsPerPage___________: 1000
+********************************************************************************
+
+CHUNK ACTION: CURRENT [cleanup_trans][][]
+[PHP ERR][E_WARNING] MSG:foreach() argument must be of type array|object, string given [CODE:2|FILE:/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Deploy/Database/DbCleanup.php|LINE:95]
+CLEAN OPTIONS [4wThlGx_options]
+	`option_name` = "duplicator_plugin_data_stats"
+	`option_name` LIKE "\_transient%"
+	`option_name` LIKE "\_site\_transient%"
+DATABASE OPTIONS DELETED [ROWS:    90]
+CHUNK ACTION: CURRENT [cleanup_extra][][]
+CLEANUP EXTRA
+	- SKIP DROP VIEWS
+	- SKIP DROP PROCS
+	- SKIP DROP FUNCS
+CHUNK ACTION: CURRENT [cleanup_packages][][]
+EMPTY PACKAGES TABLE
+CLEAN PACKAGES
+DATABASE PACKAGE DELETED [ROWS:     1]
+CHUNK ACTION: CURRENT [init][][]
+
+EVALUATE TABLE: "4wThlGx_actionscheduler_actions"_________________[ROWS:   165][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_actionscheduler_actions][0]
+
+EVALUATE TABLE: "4wThlGx_actionscheduler_claims"__________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_actionscheduler_groups"__________________[ROWS:     7][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_actionscheduler_groups][0]
+
+EVALUATE TABLE: "4wThlGx_actionscheduler_logs"____________________[ROWS:   483][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_actionscheduler_logs][0]
+
+EVALUATE TABLE: "4wThlGx_commentmeta"_____________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_comments"________________________________[ROWS:   192][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_comments][0]
+
+EVALUATE TABLE: "4wThlGx_duplicator_packages"_____________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_e_events"________________________________[ROWS:     1][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_e_events][0]
+
+EVALUATE TABLE: "4wThlGx_links"___________________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_lpc_bordereau"___________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_lpc_inward_label"________________________[ROWS:     1][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_lpc_inward_label][0]
+
+EVALUATE TABLE: "4wThlGx_lpc_outward_label"_______________________[ROWS:     2][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_lpc_outward_label][0]
+
+EVALUATE TABLE: "4wThlGx_options"_________________________________[ROWS:   537][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_options][0]
+
+EVALUATE TABLE: "4wThlGx_postmeta"________________________________[ROWS:  6770][PG:   7][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_postmeta][0]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_postmeta][1]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_postmeta][2]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_postmeta][3]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_postmeta][4]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_postmeta][5]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_postmeta][6]
+
+EVALUATE TABLE: "4wThlGx_posts"___________________________________[ROWS:  1015][PG:   2][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_posts][0]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_posts][1]
+
+EVALUATE TABLE: "4wThlGx_snippets"________________________________[ROWS:     6][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_snippets][0]
+
+EVALUATE TABLE: "4wThlGx_termmeta"________________________________[ROWS:     1][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_termmeta][0]
+
+EVALUATE TABLE: "4wThlGx_terms"___________________________________[ROWS:    17][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_terms][0]
+
+EVALUATE TABLE: "4wThlGx_term_relationships"______________________[ROWS:   628][PG:   1][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_term_taxonomy"___________________________[ROWS:    17][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_term_taxonomy][0]
+
+EVALUATE TABLE: "4wThlGx_usermeta"________________________________[ROWS:   113][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_usermeta][0]
+
+EVALUATE TABLE: "4wThlGx_users"___________________________________[ROWS:     3][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_users][0]
+
+EVALUATE TABLE: "4wThlGx_wc_admin_notes"__________________________[ROWS:    70][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_admin_notes][0]
+
+EVALUATE TABLE: "4wThlGx_wc_admin_note_actions"___________________[ROWS:    97][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_admin_note_actions][0]
+
+EVALUATE TABLE: "4wThlGx_wc_category_lookup"______________________[ROWS:     1][PG:   1][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wc_customer_lookup"______________________[ROWS:   126][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_customer_lookup][0]
+
+EVALUATE TABLE: "4wThlGx_wc_download_log"_________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wc_orders"_______________________________[ROWS:   375][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_orders][0]
+
+EVALUATE TABLE: "4wThlGx_wc_orders_meta"__________________________[ROWS:  2024][PG:   3][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_orders_meta][0]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_orders_meta][1]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_orders_meta][2]
+
+EVALUATE TABLE: "4wThlGx_wc_order_addresses"______________________[ROWS:   489][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_order_addresses][0]
+
+EVALUATE TABLE: "4wThlGx_wc_order_coupon_lookup"__________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wc_order_operational_data"_______________[ROWS:   375][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_order_operational_data][0]
+
+EVALUATE TABLE: "4wThlGx_wc_order_product_lookup"_________________[ROWS:   511][PG:   1][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wc_order_stats"__________________________[ROWS:   354][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_order_stats][0]
+
+EVALUATE TABLE: "4wThlGx_wc_order_tax_lookup"_____________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wc_product_attributes_lookup"____________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wc_product_download_directories"_________[ROWS:     2][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_product_download_directories][0]
+
+EVALUATE TABLE: "4wThlGx_wc_product_meta_lookup"__________________[ROWS:   313][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_product_meta_lookup][0]
+
+EVALUATE TABLE: "4wThlGx_wc_rate_limits"__________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wc_reserved_stock"_______________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wc_tax_rate_classes"_____________________[ROWS:     2][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wc_tax_rate_classes][0]
+
+EVALUATE TABLE: "4wThlGx_wc_webhooks"_____________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_api_keys"____________________[ROWS:     1][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_api_keys][0]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_attribute_taxonomies"________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_downloadable_product_permissions"[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_log"_________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_order_itemmeta"______________[ROWS:  5702][PG:   6][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_order_itemmeta][0]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_order_itemmeta][1]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_order_itemmeta][2]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_order_itemmeta][3]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_order_itemmeta][4]
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_order_itemmeta][5]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_order_items"_________________[ROWS:   730][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_order_items][0]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_payment_tokenmeta"___________[ROWS:     4][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_payment_tokenmeta][0]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_payment_tokens"______________[ROWS:     1][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_payment_tokens][0]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_sessions"____________________[ROWS:     2][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_sessions][0]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_shipping_zones"______________[ROWS:    11][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_shipping_zones][0]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_shipping_zone_locations"_____[ROWS:   248][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_shipping_zone_locations][0]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_shipping_zone_methods"_______[ROWS:    28][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_woocommerce_shipping_zone_methods][0]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_tax_rates"___________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_woocommerce_tax_rate_locations"__________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wpforms_logs"____________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wpforms_payments"________________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wpforms_payment_meta"____________________[ROWS:     0][PG:   0][SCAN:no columns  ]
+
+EVALUATE TABLE: "4wThlGx_wpforms_tasks_meta"______________________[ROWS:     2][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wpforms_tasks_meta][0]
+
+EVALUATE TABLE: "4wThlGx_wpmailsmtp_debug_events"_________________[ROWS:     8][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wpmailsmtp_debug_events][0]
+
+EVALUATE TABLE: "4wThlGx_wpmailsmtp_tasks_meta"___________________[ROWS:     1][PG:   1][SCAN:text columns]
+	--- BASE STRINGS ---
+	SEARCH[path ]  1:"/var/www/vhosts/peaceful-satoshi.85-215-164-154.plesk.page/httpdocs" => "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+	SEARCH[urlnd]  2:"https://peaceful-satoshi.85-215-164-154.plesk.page" => "https://checkout.shopradar.app"
+	CHUNK ACTION: CURRENT [search_replace][4wThlGx_wpmailsmtp_tasks_meta][0]
+--------------------------------------
+SCANNED:	Tables:62 	|	 Rows:20295 	|	 Cells:129242 
+UPDATED:	Tables:8 	|	 Rows:1108 	|	 Cells:1109 
+ERRORS:		0 
+RUNTIME:	2.539000 sec
+CHUNK ACTION: CURRENT [rem_maintenance][][]
+
+====================================
+REMOVE MAINTENANCE MODE
+====================================
+MAINTENANCE MODE DISABLE
+CHUNK ACTION: CURRENT [config_update][][]
+SET CONFIG FILES
+Retained original entry wpconfig target:/var/www/vhosts/checkout.shopradar.app/httpdocs/wp-config.php
+New htaccess file created:/var/www/vhosts/checkout.shopradar.app/httpdocs/.htaccess
+
+====================================
+CONFIGURATION FILE UPDATES
+====================================
+	TRANSFORMER[no wpmu]: WP_ALLOW_MULTISITE constant removed from WP config file
+	UPDATE ABSPATH "dirname(__FILE__) . '/'"
+	UPDATE DB_NAME ""admin_chekout""
+	UPDATE DB_USER "** OBSCURED **"
+	UPDATE DB_PASSWORD "** OBSCURED **"
+	UPDATE DB_HOST ""localhost""
+	UPDATE DB_CHARSET "utf8mb3"
+	UPDATE DB_COLLATE ""
+	WP CONFIG UPDATE WP_DEBUG "true"
+	WP CONFIG UPDATE WP_DEBUG_LOG "true"
+	WP CONFIG UPDATE WP_DEBUG_DISPLAY "true"
+	
+*** UPDATED WP CONFIG FILE ***
+
+====================================
+HTACCESS UPDATE
+====================================
+
+WEB SERVER CONFIGURATION FILE UPDATED:
+- Preparing .htaccess file with basic setup.
+HTACCESS FILE - Successfully updated the .htaccess file setting.
+
+====================================
+INDEX.PHP UPDATE
+====================================
+INDEX.PHP updated with new blog header "dirname(__FILE__) . '/wp-blog-header.php'"
+
+CHUNK ACTION: CURRENT [gen_update][][]
+
+====================================
+GENERAL UPDATES
+====================================
+
+====================================
+MANAGE PLUGINS
+====================================
+CHUNK ACTION: CURRENT [gen_clean][][]
+
+====================================
+GENERAL CLEANUP
+====================================
+RESET ALL USERS SESSION TOKENS
+MIGRATION INFO SET
+CHUNK ACTION: CURRENT [create_admin][][]
+
+====================================
+RESET USERS PASSWORD
+====================================
+CHUNK ACTION: CURRENT [notice_test][][]
+
+====================================
+CHECK FOR INDEX.HTML
+====================================
+NO INDEX.HTML WAS FOUND
+
+====================================
+NOTICES TEST
+====================================
+No General Notices Found
+
+CHUNK ACTION: CURRENT [cleanup_tmp_files][][]
+
+====================================
+CLEANUP TMP FILES
+====================================
+CHUNK ACTION: CURRENT [set_files_perms][][]
+
+====================================
+SET PARAMS PERMISSION
+====================================
+
+*** SET FOLDER PERMISSION AFTER EXTRACTION
+--------------------------------------
+PATHS MAPPING : "/var/www/vhosts/checkout.shopradar.app/httpdocs"
+--------------------------------------
+SET FOLDER PERMISSION DONE
+CHUNK ACTION: CURRENT [final_report][][]
+
+====================================
+FINAL REPORT NOTICES
+====================================
+
+STEP-3 COMPLETE @ 03:49:05 - RUNTIME: 4.5986 sec. 
+
+
+AJAX ACTION [webupdate] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [finalpre] START
+AJAX ACTION [finalpre] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+-------------------------
+AJAX ACTION [finalafter] START
+AJAX ACTION [finalafter] SUCCESS
+-------------------------
+
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/src/Core/Bootstrap.php:71] RESET TIME
+
+====================================
+FINAL REPORT NOTICES LIST
+====================================
+-----------------------
+[NOTICE] Warnings or notices on WordPress front-end tests!
+	SECTIONS: general
+	LONG MSG: SCRIPT FILE TEST: /var/www/vhosts/checkout.shopradar.app/httpdocs/index.php
+E_WARNING Constant WP_DEBUG already defined
+	FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-config.php[90]
+	--- TRACE ---
+	FUNCTION: define                        FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-config.php[90]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-load.php[50]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-blog-header.php[13]
+	FUNCTION: require                       FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/index.php[17]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/wp_test_script_7d407db-08153842.php[117]
+-----
+For solutions to these issues see the online FAQs 
+https://duplicator.com/knowledge-base/ 
+E_WARNING is_readable(): open_basedir restriction in effect. File(/dev/urandom) is not within the allowed path(s): (/var/www/vhosts/checkout.shopradar.app/:/tmp/)
+	FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/class-phpass.php[73]
+	--- TRACE ---
+	FUNCTION: call_user_func_array          FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/wpforms-lite/src/ErrorHandler.php[192]
+	CLASS___: WPForms\ErrorHandler->error_handlerFILE: [-1]
+	FUNCTION: is_readable                   FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/class-phpass.php[73]
+	CLASS___: PasswordHash->get_random_bytesFILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/class-wc-session-handler.php[241]
+	CLASS___: WC_Session_Handler->generate_customer_idFILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/class-wc-session-handler.php[134]
+	CLASS___: WC_Session_Handler->init_session_cookieFILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/class-wc-session-handler.php[71]
+	CLASS___: WC_Session_Handler->init      FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/class-woocommerce.php[1037]
+	CLASS___: WooCommerce->initialize_sessionFILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/wc-core-functions.php[2539]
+	FUNCTION: wc_load_cart                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/class-woocommerce.php[833]
+	CLASS___: WooCommerce->init             FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/class-wp-hook.php[324]
+	CLASS___: WP_Hook->apply_filters        FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/class-wp-hook.php[348]
+	CLASS___: WP_Hook->do_action            FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/plugin.php[517]
+	FUNCTION: do_action                     FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-settings.php[700]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-config.php[102]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-load.php[50]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-blog-header.php[13]
+	FUNCTION: require                       FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/index.php[17]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/wp_test_script_7d407db-08153842.php[117]
+-----
+For solutions to these issues see the online FAQs 
+https://duplicator.com/knowledge-base/ 
+E_WARNING is_readable(): open_basedir restriction in effect. File(/dev/urandom) is not within the allowed path(s): (/var/www/vhosts/checkout.shopradar.app/:/tmp/)
+	FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/class-phpass.php[73]
+	--- TRACE ---
+	CLASS___: Duplicator\Installer\Utils\Tests\WP\TestsErrorHandler::shutdownFILE: [-1]
+-----
+For solutions to these issues see the online FAQs 
+https://duplicator.com/knowledge-base/ 
+
+
+-----------------------
+[NOTICE] Warnings or notices on WordPress backend tests!
+	SECTIONS: general
+	LONG MSG: SCRIPT FILE TEST: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-login.php
+E_WARNING Constant WP_DEBUG already defined
+	FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-config.php[90]
+	--- TRACE ---
+	FUNCTION: define                        FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-config.php[90]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-load.php[50]
+	FUNCTION: require                       FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-login.php[12]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/wp_test_script_7d407db-08153842.php[117]
+-----
+For solutions to these issues see the online FAQs 
+https://duplicator.com/knowledge-base/ 
+E_WARNING is_readable(): open_basedir restriction in effect. File(/dev/urandom) is not within the allowed path(s): (/var/www/vhosts/checkout.shopradar.app/:/tmp/)
+	FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/class-phpass.php[73]
+	--- TRACE ---
+	FUNCTION: call_user_func_array          FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/wpforms-lite/src/ErrorHandler.php[192]
+	CLASS___: WPForms\ErrorHandler->error_handlerFILE: [-1]
+	FUNCTION: is_readable                   FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/class-phpass.php[73]
+	CLASS___: PasswordHash->get_random_bytesFILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/class-wc-session-handler.php[241]
+	CLASS___: WC_Session_Handler->generate_customer_idFILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/class-wc-session-handler.php[134]
+	CLASS___: WC_Session_Handler->init_session_cookieFILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/class-wc-session-handler.php[71]
+	CLASS___: WC_Session_Handler->init      FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/class-woocommerce.php[1037]
+	CLASS___: WooCommerce->initialize_sessionFILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/wc-core-functions.php[2539]
+	FUNCTION: wc_load_cart                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/plugins/woocommerce/includes/class-woocommerce.php[833]
+	CLASS___: WooCommerce->init             FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/class-wp-hook.php[324]
+	CLASS___: WP_Hook->apply_filters        FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/class-wp-hook.php[348]
+	CLASS___: WP_Hook->do_action            FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/plugin.php[517]
+	FUNCTION: do_action                     FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-settings.php[700]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-config.php[102]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-load.php[50]
+	FUNCTION: require                       FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-login.php[12]
+	FUNCTION: require_once                  FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-content/wp_test_script_7d407db-08153842.php[117]
+-----
+For solutions to these issues see the online FAQs 
+https://duplicator.com/knowledge-base/ 
+E_WARNING is_readable(): open_basedir restriction in effect. File(/dev/urandom) is not within the allowed path(s): (/var/www/vhosts/checkout.shopradar.app/:/tmp/)
+	FILE: /var/www/vhosts/checkout.shopradar.app/httpdocs/wp-includes/class-phpass.php[73]
+	--- TRACE ---
+	CLASS___: Duplicator\Installer\Utils\Tests\WP\TestsErrorHandler::shutdownFILE: [-1]
+-----
+For solutions to these issues see the online FAQs 
+https://duplicator.com/knowledge-base/ 
+
+
+====================================
+LOG-TIME[/var/www/vhosts/checkout.shopradar.app/httpdocs/dup-installer/ctrls/ctrl.base.php:227][DELTA:   0.10729]  MESSAGE:END RENDER PAGE

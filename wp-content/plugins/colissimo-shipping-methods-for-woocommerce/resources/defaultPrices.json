@@ -1,0 +1,2021 @@
+{
+  "ZFR": {
+    "lpc_nosign": [
+      {
+        "weight_min": 0,
+        "weight_max": 251,
+        "price": "6.72"
+      },
+      {
+        "weight_min": 251,
+        "weight_max": 501,
+        "price": "7.57"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 751,
+        "price": "8.45"
+      },
+      {
+        "weight_min": 751,
+        "weight_max": 1001,
+        "price": "9.17"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "10.29"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "11.29"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "12.32"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "13.30"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "13.92"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "14.89"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "15.86"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "16.87"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "17.85"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 11001,
+        "price": "18.46"
+      },
+      {
+        "weight_min": 11001,
+        "weight_max": 12001,
+        "price": "19.42"
+      },
+      {
+        "weight_min": 12001,
+        "weight_max": 13001,
+        "price": "20.37"
+      },
+      {
+        "weight_min": 13001,
+        "weight_max": 14001,
+        "price": "21.37"
+      },
+      {
+        "weight_min": 14001,
+        "weight_max": 15001,
+        "price": "22.33"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 16001,
+        "price": "23.28"
+      },
+      {
+        "weight_min": 16001,
+        "weight_max": 17001,
+        "price": "24.24"
+      },
+      {
+        "weight_min": 17001,
+        "weight_max": 18001,
+        "price": "25.21"
+      },
+      {
+        "weight_min": 18001,
+        "weight_max": 19001,
+        "price": "26.18"
+      },
+      {
+        "weight_min": 19001,
+        "weight_max": 20001,
+        "price": "27.13"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 21001,
+        "price": "27.83"
+      },
+      {
+        "weight_min": 21001,
+        "weight_max": 22001,
+        "price": "28.77"
+      },
+      {
+        "weight_min": 22001,
+        "weight_max": 23001,
+        "price": "29.74"
+      },
+      {
+        "weight_min": 23001,
+        "weight_max": 24001,
+        "price": "30.70"
+      },
+      {
+        "weight_min": 24001,
+        "weight_max": 25001,
+        "price": "31.62"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 26001,
+        "price": "32.60"
+      },
+      {
+        "weight_min": 26001,
+        "weight_max": 27001,
+        "price": "33.53"
+      },
+      {
+        "weight_min": 27001,
+        "weight_max": 28001,
+        "price": "34.49"
+      },
+      {
+        "weight_min": 28001,
+        "weight_max": 29001,
+        "price": "35.48"
+      },
+      {
+        "weight_min": 29001,
+        "weight_max": 30001,
+        "price": "36.39"
+      }
+    ],
+    "lpc_sign": [
+      {
+        "weight_min": 0,
+        "weight_max": 251,
+        "price": "7.77"
+      },
+      {
+        "weight_min": 251,
+        "weight_max": 501,
+        "price": "8.62"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 751,
+        "price": "9.50"
+      },
+      {
+        "weight_min": 751,
+        "weight_max": 1001,
+        "price": "10.22"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "11.34"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "12.34"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "13.37"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "14.35"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "14.97"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "15.94"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "16.91"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "17.92"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "18.90"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 11001,
+        "price": "19.51"
+      },
+      {
+        "weight_min": 11001,
+        "weight_max": 12001,
+        "price": "20.47"
+      },
+      {
+        "weight_min": 12001,
+        "weight_max": 13001,
+        "price": "21.42"
+      },
+      {
+        "weight_min": 13001,
+        "weight_max": 14001,
+        "price": "22.42"
+      },
+      {
+        "weight_min": 14001,
+        "weight_max": 15001,
+        "price": "23.38"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 16001,
+        "price": "24.33"
+      },
+      {
+        "weight_min": 16001,
+        "weight_max": 17001,
+        "price": "25.29"
+      },
+      {
+        "weight_min": 17001,
+        "weight_max": 18001,
+        "price": "26.26"
+      },
+      {
+        "weight_min": 18001,
+        "weight_max": 19001,
+        "price": "27.23"
+      },
+      {
+        "weight_min": 19001,
+        "weight_max": 20001,
+        "price": "28.18"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 21001,
+        "price": "28.88"
+      },
+      {
+        "weight_min": 21001,
+        "weight_max": 22001,
+        "price": "29.82"
+      },
+      {
+        "weight_min": 22001,
+        "weight_max": 23001,
+        "price": "30.79"
+      },
+      {
+        "weight_min": 23001,
+        "weight_max": 24001,
+        "price": "31.75"
+      },
+      {
+        "weight_min": 24001,
+        "weight_max": 25001,
+        "price": "32.67"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 26001,
+        "price": "33.65"
+      },
+      {
+        "weight_min": 26001,
+        "weight_max": 27001,
+        "price": "34.58"
+      },
+      {
+        "weight_min": 27001,
+        "weight_max": 28001,
+        "price": "35.54"
+      },
+      {
+        "weight_min": 28001,
+        "weight_max": 29001,
+        "price": "36.53"
+      },
+      {
+        "weight_min": 29001,
+        "weight_max": 30001,
+        "price": "37.44"
+      }
+    ],
+    "lpc_relay": [
+      {
+        "weight_min": 0,
+        "weight_max": 251,
+        "price": "5.11"
+      },
+      {
+        "weight_min": 251,
+        "weight_max": 501,
+        "price": "5.95"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 751,
+        "price": "6.85"
+      },
+      {
+        "weight_min": 751,
+        "weight_max": 1001,
+        "price": "7.57"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "8.68"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "9.68"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "10.70"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "11.69"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "12.32"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "13.28"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "14.26"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "15.26"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "16.23"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 11001,
+        "price": "16.86"
+      },
+      {
+        "weight_min": 11001,
+        "weight_max": 12001,
+        "price": "17.82"
+      },
+      {
+        "weight_min": 12001,
+        "weight_max": 13001,
+        "price": "18.77"
+      },
+      {
+        "weight_min": 13001,
+        "weight_max": 14001,
+        "price": "19.76"
+      },
+      {
+        "weight_min": 14001,
+        "weight_max": 15001,
+        "price": "20.71"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 16001,
+        "price": "21.67"
+      },
+      {
+        "weight_min": 16001,
+        "weight_max": 17001,
+        "price": "22.63"
+      },
+      {
+        "weight_min": 17001,
+        "weight_max": 18001,
+        "price": "23.59"
+      },
+      {
+        "weight_min": 18001,
+        "weight_max": 19001,
+        "price": "24.57"
+      },
+      {
+        "weight_min": 19001,
+        "weight_max": 20001,
+        "price": "25.51"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 21001,
+        "price": "26.21"
+      },
+      {
+        "weight_min": 21001,
+        "weight_max": 22001,
+        "price": "27.16"
+      },
+      {
+        "weight_min": 22001,
+        "weight_max": 23001,
+        "price": "28.13"
+      },
+      {
+        "weight_min": 23001,
+        "weight_max": 24001,
+        "price": "29.08"
+      },
+      {
+        "weight_min": 24001,
+        "weight_max": 25001,
+        "price": "30.02"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 26001,
+        "price": "30.98"
+      },
+      {
+        "weight_min": 26001,
+        "weight_max": 27001,
+        "price": "31.93"
+      },
+      {
+        "weight_min": 27001,
+        "weight_max": 28001,
+        "price": "32.89"
+      },
+      {
+        "weight_min": 28001,
+        "weight_max": 29001,
+        "price": "33.86"
+      },
+      {
+        "weight_min": 29001,
+        "weight_max": 30001,
+        "price": "34.79"
+      }
+    ]
+  },
+  "Z1": {
+    "lpc_nosign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "8.60"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "10.61"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "11.39"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "12.26"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "13.11"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "13.91"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "14.71"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "15.51"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "16.31"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "17.11"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "17.91"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "22.48"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "27.04"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "31.63"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "36.20"
+      }
+    ],
+    "lpc_sign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "9.33"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "11.39"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "12.19"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "13.07"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "13.97"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "14.78"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "15.60"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "16.41"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "17.23"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "18.06"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "18.88"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "23.55"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "28.24"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "32.94"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "37.63"
+      }
+    ],
+    "lpc_relay": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "7.33"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "9.39"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "10.19"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "11.07"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "11.97"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "12.78"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "13.60"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "14.41"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "15.23"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "16.06"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "16.88"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "21.55"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "26.24"
+      }
+    ]
+  },
+  "Z2": {
+    "lpc_sign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "10.72"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "13.63"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "15.24"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "16.24"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "17.12"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "18.06"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "18.93"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "19.93"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "20.81"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "21.68"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "22.56"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "27.44"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "32.18"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "36.91"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "41.67"
+      }
+    ],
+    "lpc_sign_ddp": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "10.72"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "13.63"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "15.24"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "16.24"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "17.12"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "18.06"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "18.93"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "19.93"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "20.81"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "21.68"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "22.56"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "27.44"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "32.18"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "36.91"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "41.67"
+      }
+    ],
+    "lpc_relay": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "8.72"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "11.63"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "13.24"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "14.24"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "15.12"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "16.06"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "16.93"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "17.93"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "18.81"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "19.68"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "20.56"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "25.44"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "30.18"
+      }
+    ]
+  },
+  "Z3": {
+    "lpc_nosign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "11.38"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "14.27"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "16.01"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "17.50"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "19.32"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "21.16"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "28.02"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "29.65"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "31.16"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "32.69"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "34.18"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "42.77"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "51.22"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "59.73"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "62.13"
+      }
+    ],
+    "lpc_sign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "11.94"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "14.84"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "16.60"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "18.09"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "19.91"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "21.76"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "28.66"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "30.30"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "31.82"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "33.34"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "34.86"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "43.48"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "51.98"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "60.51"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "62.94"
+      }
+    ],
+    "lpc_sign_ddp": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "11.76"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "14.62"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "16.35"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "17.82"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "19.62"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "21.44"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "28.24"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "29.85"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "31.35"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "32.85"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "34.34"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "42.84"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "51.21"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "59.62"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "62.01"
+      }
+    ],
+    "lpc_relay": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "9.94"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "12.84"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "14.60"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "16.09"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "17.91"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "19.76"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "26.66"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "28.30"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "29.82"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "31.34"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "32.86"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "41.48"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "49.98"
+      }
+    ]
+  },
+  "Z4": {
+    "lpc_sign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "13.99"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "17.11"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "18.84"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "20.66"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "23.10"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "27.93"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "31.60"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "36.00"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "41.35"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "44.45"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "48.24"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "65.24"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "76.54"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "90.66"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "105.18"
+      }
+    ],
+    "lpc_relay": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "11.99"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "15.11"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "16.84"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "18.66"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "21.10"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "25.93"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "29.60"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "34.00"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "39.35"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "42.45"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "46.24"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "63.24"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "74.54"
+      }
+    ]
+  },
+  "Z5": {
+    "lpc_sign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "27.53"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "30.44"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "41.74"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "53.02"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "60.78"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "64.87"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "82.93"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "96.01"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "106.36"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "110.85"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "116.37"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "170.40"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "186.62"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "239.54"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "276.05"
+      }
+    ],
+    "lpc_sign_ddp": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "27.12"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "29.99"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "41.12"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "52.24"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "59.88"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "63.91"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "81.70"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "94.59"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "104.79"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "109.21"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "114.65"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "167.88"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "183.86"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "236.00"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "271.97"
+      }
+    ]
+  },
+  "Z6": {
+    "lpc_sign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "31.57"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "37.14"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "50.99"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "65.13"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "78.99"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "90.82"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "104.33"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "117.97"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "131.50"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "145.34"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "158.87"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "220.12"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "282.72"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "343.96"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "405.23"
+      }
+    ],
+    "lpc_sign_ddp": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "31.10"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "36.59"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "50.24"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "64.17"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "77.82"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "89.48"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "102.79"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "116.23"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "129.56"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "143.19"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "156.52"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "216.87"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "278.54"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "338.88"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "399.24"
+      }
+    ]
+  },
+  "OM1": {
+    "lpc_nosign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "11.43"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "17.33"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "23.61"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "29.91"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "36.20"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "40.64"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "48.81"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "55.07"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "59.96"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "65.94"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "73.10"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "102.43"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "131.81"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "164.89"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "199.25"
+      }
+    ],
+    "lpc_sign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "15.59"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "19.99"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "26.96"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "33.92"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "39.41"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "45.73"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "54.81"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "61.78"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "65.73"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "72.40"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "79.05"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "112.35"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "140.08"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "170.99"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "203.29"
+      }
+    ]
+  },
+  "OM2": {
+    "lpc_nosign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "13.57"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "21.08"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "37.47"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "53.83"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "67.17"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "82.83"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "103.01"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "119.39"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "132.18"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "145.52"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "161.18"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "246.30"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "313.21"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "387.03"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "463.90"
+      }
+    ],
+    "lpc_sign": [
+      {
+        "weight_min": 0,
+        "weight_max": 501,
+        "price": "22.87"
+      },
+      {
+        "weight_min": 501,
+        "weight_max": 1001,
+        "price": "28.30"
+      },
+      {
+        "weight_min": 1001,
+        "weight_max": 2001,
+        "price": "44.03"
+      },
+      {
+        "weight_min": 2001,
+        "weight_max": 3001,
+        "price": "62.00"
+      },
+      {
+        "weight_min": 3001,
+        "weight_max": 4001,
+        "price": "74.90"
+      },
+      {
+        "weight_min": 4001,
+        "weight_max": 5001,
+        "price": "90.51"
+      },
+      {
+        "weight_min": 5001,
+        "weight_max": 6001,
+        "price": "110.98"
+      },
+      {
+        "weight_min": 6001,
+        "weight_max": 7001,
+        "price": "124.90"
+      },
+      {
+        "weight_min": 7001,
+        "weight_max": 8001,
+        "price": "137.34"
+      },
+      {
+        "weight_min": 8001,
+        "weight_max": 9001,
+        "price": "152.96"
+      },
+      {
+        "weight_min": 9001,
+        "weight_max": 10001,
+        "price": "168.55"
+      },
+      {
+        "weight_min": 10001,
+        "weight_max": 15001,
+        "price": "253.85"
+      },
+      {
+        "weight_min": 15001,
+        "weight_max": 20001,
+        "price": "320.42"
+      },
+      {
+        "weight_min": 20001,
+        "weight_max": 25001,
+        "price": "394.17"
+      },
+      {
+        "weight_min": 25001,
+        "weight_max": 30001,
+        "price": "471.04"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2176 @@
+# Translation of Plugins - Colissimo Officiel : Méthodes de livraison pour WooCommerce - Stable (latest release) in French (France)
+# This file is distributed under the same license as the Plugins - Colissimo Officiel : Méthodes de livraison pour WooCommerce - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-04-30 13:18:16+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - Colissimo Officiel : Méthodes de livraison pour WooCommerce - Stable (latest release)\n"
+
+#: includes/shipping/lpc_abstract_shipping.php:60
+msgctxt "Tax status"
+msgid "None"
+msgstr "Aucune"
+
+#: includes/shipping/lpc_abstract_shipping.php:59
+msgid "Taxable"
+msgstr "Taxable"
+
+#: includes/shipping/lpc_abstract_shipping.php:55
+msgid "If a cost is defined, this controls if taxes are applied to that cost."
+msgstr "Si un coût est défini, cela contrôle si des taxes sont appliquées à ce coût."
+
+#: includes/shipping/lpc_abstract_shipping.php:54
+msgid "Tax status"
+msgstr "État de la TVA"
+
+#: includes/invoices/lpc_invoice_generate_action.php:113
+msgid "Note"
+msgstr "Note"
+
+#: admin/partials/settings/packaging_materials.php:11
+msgid "Colissimo Box / Labels and packagings"
+msgstr "Colissimo Box/Etiquettes et emballages"
+
+#: admin/partials/settings/packaging_materials.php:7
+msgid "For your postage needs, order your labels in rolls or boxes directly from your dedicated space %s, and enjoy the best prices and quality standards on the market."
+msgstr "Pour vos affranchissements, commandez directement vos étiquettes en rouleau ou en boîte sur votre espace dédié %s, et bénéficiez des meilleurs prix et standards de qualité du marché."
+
+#: admin/partials/settings/link.php:18
+msgid "Labels and packagings"
+msgstr "Etiquettes et emballages"
+
+#: admin/orders/lpc_orders_table.php:747
+msgid "Required format:<br/>order_id,tracking_number<br/>123,6C12345678910<br/>456,6C12345678911"
+msgstr "Format attendu :<br/>order_id,tracking_number<br/>123,6C12345678910<br/>456,6C12345678911"
+
+#: public/order/lpc_order_tracking.php:111
+msgid "Parcel n°%s"
+msgstr "Colis n°%s"
+
+#: public/order/lpc_order_tracking.php:99
+msgid "Tracking"
+msgstr "Suivi"
+
+#: public/order/lpc_order_tracking.php:92
+msgid "Colissimo tracking"
+msgstr "Suivi Colissimo"
+
+#: admin/partials/settings/secured_return.php:14
+msgid "If the secured return is enabled, only your customers will be able to generate return labels."
+msgstr "Si le retour sécurisé est activé, seuls vos clients/clientes pourront générer des étiquettes de retour."
+
+#: admin/partials/settings/onboarding.php:58
+msgid "The User Name must be the one you use to connect to %s."
+msgstr "L’identifiant doit être celui que vous utilisez pour vous connecter sur %s."
+
+#: public/partials/order/return_bal_confirmation.php:31
+msgid "Put your parcel in your mailbox before the appointment time."
+msgstr "Mettez votre colis dans votre boîte aux lettres avant l’heure du rendez-vous."
+
+#: public/partials/order/return.php:93
+#: public/partials/order/return_bal_confirmation.php:36
+msgid "Track your parcel shipment on %s"
+msgstr "Suivez la livraison de votre colis sur %s"
+
+#: public/partials/order/return.php:84
+msgid "Drop off your parcel at the post office of your choice:"
+msgstr "Déposez votre colis dans le bureau de poste de votre choix :"
+
+#: public/partials/order/return.php:82
+#: public/partials/order/return_bal_confirmation.php:30
+msgid "Print your label and stick it on your parcel."
+msgstr "Imprimez votre étiquette et collez-la sur votre colis."
+
+#: public/partials/order/return.php:75
+msgid "At the drop-off point, present your barcode to your contact or to the machine (or your 9-character code) to have your label printed and make your deposit."
+msgstr "En point de dépôt, présentez votre code à barres à votre interlocuteur ou à l’automate (ou votre code à 9 caractères) pour bénéficier de l’impression de votre étiquette et effectuer votre dépôt."
+
+#: public/partials/order/return.php:69
+msgid "Go to the post office of your choice:"
+msgstr "Rendez-vous dans le bureau de poste de votre choix :"
+
+#: public/partials/order/return.php:66
+#: public/partials/order/return_bal_confirmation.php:29
+msgid "Pack your products."
+msgstr "Emballez votre marchandise."
+
+#: public/partials/order/return.php:64
+#: public/partials/order/return_bal_confirmation.php:27
+msgid "How to return your parcel?"
+msgstr "Comment retourner votre colis ?"
+
+#: public/partials/order/return.php:5
+msgid "Return details"
+msgstr "Détails du retour"
+
+#: public/order/lpc_order_tracking.php:169
+msgid "Return products"
+msgstr "Effectuer un retour"
+
+#: admin/partials/settings/secured_return.php:30
+msgid "activate the service"
+msgstr "activer le service"
+
+#: admin/partials/settings/secured_return.php:29
+msgid "This option depends on the service activation in your Colissimo client space [%s]"
+msgstr "Cette option est conditionnée à l’activation du service dans votre espace client Colissimo [%s]"
+
+#: admin/partials/settings/secured_return.php:24
+msgid "Only active for return labels generated from the client's order page."
+msgstr "Uniquement actif pour les étiquettes de retour générées depuis la page de commande du client."
+
+#: admin/partials/settings/secured_return.php:18
+msgid "Generate a QR code that your clients can scan at a post office to print a label. This format is used to secure the return parcel deposit."
+msgstr "Générez un code QR permettant à vos clients de le scanner en bureau de poste pour imprimer une étiquette. Ce format sert à sécuriser le dépôt du colis retour."
+
+#: admin/partials/settings/secured_return.php:4
+#: admin/partials/settings/secured_return.php:9
+msgid "Activate secured return"
+msgstr "Activer le retour sécurisé"
+
+#: includes/pick_up/lpc_generate_relays_payload.php:109
+msgid "Application key required to get relay points"
+msgstr "Clé de connexion requise pour obtenir les points de retrait"
+
+#: admin/partials/settings/onboarding.php:25
+msgid "the contract"
+msgstr "le contrat"
+
+#: admin/partials/settings/onboarding.php:24
+msgid "Choose %s best matching your needs."
+msgstr "Choisissez %s correspondant le mieux à vos besoins."
+
+#: admin/partials/settings/link.php:13
+msgid "Services settings"
+msgstr "Paramétrage des services"
+
+#: admin/partials/settings/block_code.php:7
+msgid "To benefit from the secured code during delivery, you must contact your Colissimo advisor and they will activate it for you. This option will be visible in your Colissimo Box enterprise space."
+msgstr "Pour profiter du code sécurisé à la livraison, vous devez vous rapprocher de votre commercial qui se chargera de l’activer pour vous. Cette option sera visible depuis votre espace entreprise dans la Colissimo Box."
+
+#: admin/partials/settings/block_code.php:5
+msgid "Set secured code during delivery"
+msgstr "Paramétrer le code sécurisé à la livraison"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:361
+msgid "Please note: If you have not provided the recipient's email address and phone number, the code cannot be sent to the recipient and will block delivery of the parcel."
+msgstr "À noter : Si vous n’avez pas fourni l’e-mail et le numéro de téléphone du destinataire, le code ne pourra pas être transmis au destinataire et bloquera la remise du colis."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:357
+msgid "This parcel will be delivered via a secure service requiring a code. The code will be sent to the customer by email the day before delivery or by SMS on the morning of delivery, and must be given to the delivery person in order to receive the parcel. You can deactivate this option if you do not want secure delivery using a code."
+msgstr "Ce colis sera livré via un service sécurisé nécessitant un code. Le code sera envoyé au client par e-mail la veille de la livraison ou par SMS le matin de la livraison, et devra être communiqué au livreur pour recevoir le colis. Vous pouvez désactiver cette option si vous ne souhaitez pas une livraison sécurisée par code."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:353
+msgid "Activate blocking code"
+msgstr "Activer code bloquant"
+
+#: admin/lpc_settings_tab.php:874
+msgid "Your credentials must correspond to an account on https://www.colissimo.entreprise.laposte.fr with a valid Facilité or Privilège contract."
+msgstr "Vos identifiants doivent correspondre à un compte sur https://www.colissimo.entreprise.laposte.fr avec un contrat Facilité ou Privilège valide."
+
+#: admin/lpc_settings_tab.php:846
+msgid "Please enter your Colissimo application key to be able to generate labels and show the pickup map."
+msgstr "Veuillez entrer votre clé de connexion Colissimo pour pouvoir générer des étiquettes et afficher la carte des points de retrait."
+
+#: admin/lpc_settings_tab.php:395
+msgid "Application key"
+msgstr "Clé de connexion"
+
+#: admin/lpc_settings_tab.php:394
+msgid "Colissimo account"
+msgstr "Compte Colissimo"
+
+#: includes/label/lpc_label_generation_inward.php:75
+#: includes/label/lpc_label_generation_inward.php:113
+msgid "Order %s: Inward label was not generated:"
+msgstr "Commande %s : L’étiquette retour n’a pas été générée :"
+
+#: public/partials/order/return.php:8
+msgid "Select the products you would like to return:"
+msgstr "Sélectionnez les produits que vous souhaitez retourner :"
+
+#: includes/shipping/lpc_abstract_shipping.php:131
+#: includes/shipping/lpc_abstract_shipping.php:163
+msgid "No shipping class"
+msgstr "Aucune classe d’expédition"
+
+#: includes/label/lpc_inward_label_download.php:102
+msgid "Please only select products you ordered."
+msgstr "Veuillez sélectionner uniquement les produits que vous avez commandés."
+
+#: includes/label/lpc_inward_label_download.php:77
+msgid "You are not allowed to generate a return label for this order."
+msgstr "Vous n’êtes pas autorisé à générer une étiquette de retour pour cette commande."
+
+#: admin/shipping/lpc_shipping_rates.php:256
+msgid "This shipping method isn't available for this zone"
+msgstr "Cette méthode d’expédition n’est pas disponible pour cette zone"
+
+#: admin/shipping/lpc_shipping_rates.php:243
+msgid "Current zone countries not eligible to Colissimo shipping"
+msgstr "Les pays de la zone actuelle ne sont pas éligibles à l’expédition Colissimo"
+
+#: admin/shipping/lpc_shipping_rates.php:208
+msgid "Zone not found"
+msgstr "Zone non trouvée"
+
+#: admin/pickup/lpc_admin_pickup_web_service.php:145
+#: public/pickup/lpc_pickup_web_service.php:172
+msgid "Only post offices are available for this order"
+msgstr "Seuls les bureaux de poste sont disponibles pour cette commande"
+
+#: admin/partials/shipping/shipping_rates_table.php:252
+msgid "This shipping method lets you configure the \"Colissimo with signature - DDP Option\" shipping that is available and shown only for the following countries: Australia, Bahrain, Canada, China, Egypt, Hong Kong, Indonesia, Japan, Kuwait, Mexico, Oman, Philippines, Saudi Arabia, Singapore, South Africa, South Korea, Switzerland, Thailand, United Arab Emirates, United Kingdom, United States (USA)."
+msgstr "Cette méthode de livraison vous permet de régler l’envoi \"Colissimo avec signature - Option DDP\" qui est disponible et affichée uniquement pour les pays suivants : Afrique du Sud, Arabie Saoudite, Australie, Bahreïn, Canada, Chine, Corée du Sud, Égypte, Émirats Arabes Unis, États-Unis (USA), Hong Kong, Indonésie, Japon, Koweït, Mexique, Oman, Philippines, Royaume Uni, Singapour, Suisse, Thaïlande."
+
+#: admin/partials/shipping/shipping_rates_table.php:69
+msgid "Replace by Colissimo prices"
+msgstr "Remplacer par les tarifs Colissimo"
+
+#: admin/partials/shipping/shipping_rates_table.php:63
+msgid "Import a CSV file"
+msgstr "Importer un fichier CSV"
+
+#: admin/partials/settings/new_packaging.php:103
+msgid "Save"
+msgstr "Enregistrer"
+
+#: admin/partials/settings/new_packaging.php:100
+msgid "Cancel"
+msgstr "Annuler"
+
+#: admin/partials/settings/new_packaging.php:64
+msgid "Depth"
+msgstr "Profondeur"
+
+#: admin/partials/settings/new_packaging.php:53
+msgid "Width"
+msgstr "Largeur"
+
+#: admin/partials/settings/new_packaging.php:42
+msgid "Length"
+msgstr "Longueur"
+
+#: admin/partials/settings/new_packaging.php:22
+#: admin/partials/settings/new_packaging.php:92
+msgid "kg"
+msgstr "kg"
+
+#: admin/partials/settings/advanced_packaging.php:105
+msgid "Delete packagings"
+msgstr "Supprimer des emballages"
+
+#: admin/partials/settings/advanced_packaging.php:101
+msgid "Add a new packaging"
+msgstr "Ajouter un nouvel emballage"
+
+#: admin/partials/settings/advanced_packaging.php:91
+msgid "Delete"
+msgstr "Supprimer"
+
+#: admin/partials/settings/advanced_packaging.php:90
+msgid "Edit"
+msgstr "Modifier"
+
+#: admin/partials/settings/advanced_packaging.php:51
+msgid "Dimensions (cm)"
+msgstr "Dimensions (cm)"
+
+#: admin/partials/settings/advanced_packaging.php:47
+msgid "If the packaging used has an extra cost, it will be added to the calculated shipping price for the customer."
+msgstr "Si l’emballage utilisé comporte un coût supplémentaire paramétré, il sera ajouté au prix de livraison calculé pour le client."
+
+#: admin/partials/settings/advanced_packaging.php:45
+#: admin/partials/settings/new_packaging.php:28
+msgid "Extra cost"
+msgstr "Coût supplémentaire"
+
+#: admin/partials/settings/advanced_packaging.php:40
+msgid "The maximum weight the package can hold."
+msgstr "Le poids maximum que l’emballage peut contenir."
+
+#: admin/partials/settings/advanced_packaging.php:39
+#: admin/partials/settings/new_packaging.php:87
+msgid "Maximum weight (%s)"
+msgstr "Poids maximum (%s)"
+
+#: admin/partials/settings/advanced_packaging.php:34
+msgid "The maximum number of products the package can contain."
+msgstr "Le nombre maximum de produits que l’emballage peut contenir."
+
+#: admin/partials/settings/advanced_packaging.php:33
+#: admin/partials/settings/new_packaging.php:78
+msgid "Max nb of products"
+msgstr "Nb max de produits"
+
+#: admin/partials/settings/advanced_packaging.php:21
+msgid "If multiple packagings fit the cart, the one with the highest priority will be used."
+msgstr "Si plusieurs emballages conviennent pour le panier, celui avec la priorité la plus élevée sera utilisé."
+
+#: admin/partials/settings/advanced_packaging.php:20
+msgid "Priority"
+msgstr "Priorité"
+
+#: admin/partials/settings/advanced_packaging.php:7
+msgid "If a packaging fits the cart, it will be used for the shipping price calculation. Otherwise, the default packaging weight will be used."
+msgstr "Si un emballage correspond au panier, il sera utilisé pour le calcul des frais de port. Sinon, le poids d’emballage par défaut sera utilisé."
+
+#: admin/partials/settings/advanced_packaging.php:5
+msgid "Advanced packagings"
+msgstr "Emballages avancés"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:156
+msgid "Custom weight"
+msgstr "Poids personnalisé"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:147
+msgid "Packaging"
+msgstr "Emballage"
+
+#: admin/orders/lpc_orders_table.php:77
+msgid "Order number"
+msgstr "Numéro de commande"
+
+#: admin/orders/lpc_admin_order_banner.php:123
+msgid "Default packaging"
+msgstr "Emballage par défaut"
+
+#: admin/orders/lpc_admin_order_banner.php:122
+#: admin/partials/orders/lpc_admin_order_banner.php:154
+msgid "Automatic"
+msgstr "Automatique"
+
+#: admin/lpc_settings_tab.php:967
+msgid "Here are the affected zones:"
+msgstr "Voici les zones concernées :"
+
+#: admin/lpc_settings_tab.php:963
+msgid "The method \"Colissimo International\" is deprecated, it is strongly recommended to replace it with the method \"Colissimo with signature\".<br />You can export then import your price grid during this modification, the rates remain the same."
+msgstr "La méthode \"Colissimo International\" est obsolète, il est fortement recommandé de la remplacer par la méthode \"Colissimo avec signature\".<br />Vous pouvez exporter puis importer votre grille de prix lors de ce changement, les tarifs restent les mêmes."
+
+#: admin/lpc_settings_tab.php:669 public/order/lpc_order_tracking.php:97
+msgid "Parcel"
+msgstr "Colis"
+
+#: admin/lpc_settings_tab.php:516 admin/lpc_settings_tab.php:555
+#: admin/lpc_settings_tab.php:585
+msgid "Packaging not found."
+msgstr "Emballage non trouvé."
+
+#: admin/lpc_settings_tab.php:472
+msgid "New packaging"
+msgstr "Nouvel emballage"
+
+#: admin/lpc_settings_tab.php:456
+msgid "The sum of the dimensions exceeds 120cm, this packaging will not be mechanizable and may be subject to an extra cost."
+msgstr "La somme des dimensions dépasse 120cm, cet emballage ne sera pas mécanisable et pourra faire l’objet d’un surcoût."
+
+#: admin/lpc_settings_tab.php:455 admin/lpc_settings_tab.php:496
+msgid "Please fill in mandatory fields"
+msgstr "Veuillez remplir les champs requis"
+
+#: admin/lpc_settings_tab.php:454
+msgid "Are you sure you want to delete this packaging?"
+msgstr "Confirmez-vous vouloir supprimer cet emballage ?"
+
+#: admin/lpc_settings_tab.php:453
+msgid "Are you sure you want to delete the selected packagings?"
+msgstr "Confirmez-vous la suppression des emballages sélectionnés ?"
+
+#: admin/init.php:319
+msgid "Delete the selected discounts?"
+msgstr "Supprimer les réductions sélectionnées ?"
+
+#: admin/init.php:318
+msgid "Delete the selected rates?"
+msgstr "Supprimer les tarifs sélectionnés ?"
+
+#: admin/init.php:317
+msgid "Are you sure you want to replace the current prices with the default ones?"
+msgstr "Confirmez-vous que vous souhaitez remplacer les prix actuels par les prix par défaut ?"
+
+#: admin/init.php:180 admin/lpc_settings_tab.php:681
+msgid "Plugin feedback"
+msgstr "Retours sur l’extension"
+
+#: public/pickup/lpc_pickup_web_service.php:49
+#: public/pickup/lpc_pickup_widget.php:59
+msgid "Please set a pick up point"
+msgstr "Veuillez sélectionner un point de retrait"
+
+#: public/pickup/lpc_pickup_web_service.php:48
+#: public/pickup/lpc_pickup_widget.php:58
+msgid "Please set a valid phone number"
+msgstr "Veuillez entrer un numéro de téléphone valide"
+
+#: index.php:124
+msgid "LpcWcBlock Blocks"
+msgstr "Blocs LpcWcBlock"
+
+#: includes/partials/modal/feedback.php:50
+msgid "Sure, why not!"
+msgstr "Oui, pourquoi pas !"
+
+#: includes/partials/modal/feedback.php:48
+msgid "No, thanks"
+msgstr "Non, merci"
+
+#: includes/partials/modal/feedback.php:47
+msgid "Would you like to help us improve our plugin by answering our questionnaire?"
+msgstr "Souhaitez-vous nous aider à améliorer notre extension en répondant à notre questionnaire ?"
+
+#: includes/lpc_logger.php:128
+msgid "Download logs"
+msgstr "Télécharger le journal"
+
+#: admin/orders/lpc_admin_order_banner.php:393
+#: admin/orders/lpc_admin_order_banner.php:480
+msgid "Order not found"
+msgstr "Commande non trouvée"
+
+#: admin/init.php:278 admin/lpc_settings_tab.php:931
+#: includes/label/lpc_label_generation_outward.php:89
+msgid "Sign the GTC"
+msgstr "Signer les CGV"
+
+#: admin/init.php:275 admin/lpc_settings_tab.php:928
+#: includes/label/lpc_label_generation_outward.php:86
+msgid "We have detected that you have not yet signed the latest version of our GTC. Your consent is necessary in order to continue using Colissimo services. We therefore invite you to sign them on your Colissimo entreprise space, by clicking on the link below:"
+msgstr "Nous avons détecté que vous n’avez pas encore signé la dernière version de nos CGV. Votre consentement est nécessaire afin de pouvoir continuer à utiliser les services Colissimo. Nous vous invitons donc à les signer sur votre espace Colissimo entreprise, en cliquant sur le lien ci-dessous :"
+
+#: includes/partials/pickup/webservice_map.php:45
+msgid "Display more pickup points"
+msgstr "Afficher plus de points de retrait"
+
+#: admin/partials/settings/onboarding.php:157
+msgid "You can also contact the Colissimo support by phone at %1$s or the technical support by email at %2$s"
+msgstr "Vous pouvez également contacter le support Colissimo par téléphone au %1$s ou le support technique par e-mail sur %2$s"
+
+#: admin/partials/settings/onboarding.php:150
+msgid "this page"
+msgstr "cette page"
+
+#: admin/partials/settings/onboarding.php:149
+msgid "You will find video tutorials on %s."
+msgstr "Vous trouverez des tutoriels vidéos sur %s."
+
+#: admin/partials/settings/onboarding.php:145
+msgid "Need help?"
+msgstr "Besoin d’aide ?"
+
+#: admin/partials/settings/onboarding.php:139
+msgid "We have created a special page just for you, to view your new orders in %s"
+msgstr "Nous avons créé une page spéciale pour vous, pour consulter vos nouvelles commandes dans %s"
+
+#: admin/partials/settings/onboarding.php:136
+msgid "Everything is ready!"
+msgstr "Tout est prêt !"
+
+#: admin/partials/settings/onboarding.php:128
+msgid "Beware: Colissimo doesn't handle parcels over 30kg, including packaging weight. Be careful about the weight unit and when you modify the weight ranges."
+msgstr "Attention : Colissimo ne gère pas les colis de plus de 30kg, incluant le poids de l’emballage. Soyez vigilant sur l’unité de poids et lorsque vous modifiez les tranches de poids."
+
+#: admin/partials/settings/onboarding.php:124
+msgid "You can customize the titles and shipping prices of the delivery solutions for your customers"
+msgstr "Vous pouvez personnaliser les titres et les prix d’expédition des solutions de livraison pour vos clients"
+
+#: admin/partials/settings/onboarding.php:123
+msgid "Activate the shipping methods you want to show to your customers"
+msgstr "Activez les méthodes d’expédition que vous souhaitez proposer à vos clients"
+
+#: admin/partials/settings/onboarding.php:122
+msgid "The Colissimo plugin automatically creates its zones based on shipping costs rules"
+msgstr "L’extension Colissimo crée automatiquement ses zones en fonction des règles de frais d’expédition"
+
+#: admin/partials/settings/onboarding.php:119
+msgid "the \"Shipping\" tab"
+msgstr "l’onglet \"Expédition\""
+
+#: admin/partials/settings/onboarding.php:118
+msgid "Head to %s"
+msgstr "Rendez-vous dans %s"
+
+#: admin/partials/settings/onboarding.php:115
+msgid "I configure my shipping rates"
+msgstr "Je configure mes tarifs d’expédition"
+
+#: admin/partials/settings/onboarding.php:112
+msgid "The products may have a custom HS code and country of manufacture under their \"Attributes\" section"
+msgstr "Les produits peuvent avoir un code SH et un pays de fabrication personnalisés dans leur section \"Attributs\""
+
+#: admin/partials/settings/onboarding.php:111
+msgid "All the products must have a weight under their \"Shipping\" section"
+msgstr "Tous les produits doivent avoir un poids dans leur section \"Expédition\""
+
+#: admin/partials/settings/onboarding.php:107
+msgid "The shop address"
+msgstr "L’adresse de la boutique"
+
+#: admin/partials/settings/onboarding.php:106
+msgid "%s must be complete"
+msgstr "%s doit être remplie"
+
+#: admin/partials/settings/onboarding.php:103
+msgid "I make sure the WooCommerce settings are complete"
+msgstr "Je m’assure que les paramètres WooCommerce sont complets"
+
+#: admin/partials/settings/onboarding.php:97
+msgid "your customs formalities"
+msgstr "vos formalités douanières"
+
+#: admin/partials/settings/onboarding.php:96
+msgid "Enter %s for your shipments outside the European Union"
+msgstr "Saisissez %s pour vos expéditions hors Union Européenne"
+
+#: admin/partials/settings/onboarding.php:90
+msgid "the packaging weight"
+msgstr "le poids de l’emballage"
+
+#: admin/partials/settings/onboarding.php:89
+msgid "Enter %s for your parcels"
+msgstr "Saisissez %s pour vos colis"
+
+#: admin/partials/settings/onboarding.php:83
+msgid "configure the connection"
+msgstr "configurez la connexion"
+
+#: admin/partials/settings/onboarding.php:82
+msgid "In case of thermal printing, %s to your printer"
+msgstr "Dans le cas d’une impression thermique, %s à votre imprimante"
+
+#: admin/partials/settings/onboarding.php:76
+msgid "Choose the format"
+msgstr "Choisissez le format"
+
+#: admin/partials/settings/onboarding.php:75
+msgid "%s of your labels (either PDF or format for thermal printing)"
+msgstr "%s de vos étiquettes (soit PDF soit format pour impression thermique)"
+
+#: admin/partials/settings/onboarding.php:69
+msgid "your origin address"
+msgstr "votre adresse d’origine"
+
+#: admin/partials/settings/onboarding.php:68
+msgid "Enter %s to be able to generate labels"
+msgstr "Saisissez %s pour pouvoir générer des étiquettes"
+
+#: admin/partials/settings/onboarding.php:65
+msgid "I configure my settings to simplify my shipping preparations thanks to Colissimo features"
+msgstr "Je configure mes paramètres pour simplifier mes préparations d’expédition grâce aux fonctionnalités Colissimo"
+
+#: admin/partials/settings/onboarding.php:55
+msgid "To connect the plugin, you must enter your Colissimo credentials in the \"General\" tab of this plugin."
+msgstr "Pour connecter l’extension, vous devez entrer vos identifiants Colissimo dans l’onglet \"Général\" de cette extension."
+
+#: admin/partials/settings/onboarding.php:52
+msgid "I associate my account to the Colissimo plugin"
+msgstr "J’associe mon compte à l’extension Colissimo"
+
+#: admin/partials/settings/onboarding.php:49
+msgid "<u>Already registered on Colissimo?</u> Here is how to configure your plugin:"
+msgstr "<u>Déjà inscrit sur Colissimo ?</u> Voici comment configurer votre extension :"
+
+#: admin/partials/settings/onboarding.php:41
+msgid "To register for the %1$s option, fill %2$s to be contacted by a sales representative."
+msgstr "Pour souscrire à l’option %1$s, remplissez %2$s pour être contacté par un conseiller commercial."
+
+#: admin/partials/settings/onboarding.php:34
+#: admin/partials/settings/onboarding.php:43
+msgid "this commercial contact form"
+msgstr "ce formulaire de contact commercial"
+
+#: admin/partials/settings/onboarding.php:32
+msgid "To register for the %1$s option, fill %2$s to create an account and receive your ids within a few days."
+msgstr "Pour souscrire à l’option %1$s, remplissez %2$s pour créer un compte et recevoir vos identifiants sous quelques jours."
+
+#: admin/partials/settings/onboarding.php:19
+msgid "<u>Not yet registered on Colissimo?</u> Here is how to do it:"
+msgstr "<u>Pas encore inscrit sur Colissimo ?</u> Voici comment faire :"
+
+#: admin/partials/orders/lpc_orders_slip_creation.php:43
+msgid "Other parcels"
+msgstr "Autres colis"
+
+#: admin/partials/orders/lpc_orders_slip_creation.php:34
+msgid "Today's parcels"
+msgstr "Colis du jour"
+
+#: admin/partials/orders/lpc_orders_header.php:12
+msgid "Slip history"
+msgstr "Historique des bordereaux"
+
+#: admin/partials/orders/lpc_orders_header.php:8
+msgid "Slip creation"
+msgstr "Création de bordereau"
+
+#: admin/partials/orders/lpc_orders_header.php:4
+msgid "Orders"
+msgstr "Commandes"
+
+#: admin/orders/lpc_orders_table.php:808
+msgid "Label generated at %s"
+msgstr "Étiquette générée le %s"
+
+#: admin/orders/lpc_orders_table.php:491
+msgid "to:"
+msgstr "à :"
+
+#: admin/orders/lpc_orders_table.php:487
+msgid "From:"
+msgstr "De :"
+
+#: admin/orders/lpc_orders_table.php:484
+msgid "Outward labels generation date"
+msgstr "Date de génération des étiquettes aller"
+
+#: admin/orders/lpc_admin_order_banner.php:170
+msgid "Change Colissimo shipping method"
+msgstr "Changer la méthode d’expédition Colissimo"
+
+#: admin/lpc_settings_tab.php:674
+msgid "Video tutorials"
+msgstr "Tutoriels vidéo"
+
+#: admin/lpc_settings_tab.php:666
+msgid "Home"
+msgstr "Accueil"
+
+#: admin/labels/lpc_label_queries.php:317
+msgid "Print thermal error on some orders:"
+msgstr "Erreur à l’impression thermique pour certaines commandes :"
+
+#: admin/bordereau/lpc_bordereau_history_table.php:29
+msgid "Creation date"
+msgstr "Date de création"
+
+#: admin/bordereau/lpc_bordereau_history_table.php:28
+msgid "Tracking numbers"
+msgstr "Numéros de suivi"
+
+#: admin/bordereau/lpc_bordereau_history_table.php:27
+msgid "Order IDs"
+msgstr "IDs de commande"
+
+#: admin/bordereau/lpc_bordereau_history_table.php:26
+msgid "Number of parcels"
+msgstr "Nombre de colis"
+
+#: admin/bordereau/lpc_bordereau_history_table.php:25
+msgid "Bordereau ID"
+msgstr "Bordereau ID"
+
+#: admin/bordereau/lpc_bordereau_creation_table.php:144
+msgid "Generate end of period slip"
+msgstr "Générer le bordereau de fin de période"
+
+#: admin/bordereau/lpc_bordereau_creation_table.php:140
+msgid "Generate with the selected parcels"
+msgstr "Générer avec les colis sélectionnés"
+
+#: admin/bordereau/lpc_bordereau_creation_table.php:29
+msgid "Order creation date"
+msgstr "Date de création de la commande"
+
+#: admin/bordereau/lpc_bordereau_creation_table.php:28
+msgid "Label creation date"
+msgstr "Date de création de l’étiquette"
+
+#: includes/label/lpc_label_generation_payload.php:282
+#: includes/label/lpc_label_generation_payload.php:749
+#: includes/label/lpc_label_generation_payload.php:1429
+msgid "The product couldn't be found."
+msgstr "Le produit n’a pas pu être trouvé."
+
+#: admin/orders/lpc_admin_order_banner.php:142
+msgid "This order could not be loaded by WooCommerce"
+msgstr "Cette commande n’a pas pu être chargée par WooCommerce"
+
+#: admin/lpc_settings_tab.php:907
+msgid "The DIVI option General => Performance => Defer jQuery And jQuery Migrate is activated. Please disable it to prevent DIVI from breaking the Colissimo widget, or change the pickup map type."
+msgstr "L’option DIVI Général => Performance => Différer jQuery et jQuery Migrate est activée. Veuillez la désactiver pour empêcher DIVI de casser le widget Colissimo, ou changez de type de carte de points de retrait"
+
+#: admin/lpc_settings_tab.php:341
+#: admin/partials/settings/advanced_packaging.php:28
+msgid "The packaging weight will be added to the products weight on label generation."
+msgstr "Le poids de l’emballage sera ajouté au poids des produits lors de la génération de l’étiquette."
+
+#: public/partials/pickup/pick_up_info.php:22
+msgid "SELECTED RELAY"
+msgstr "POINT DE RETRAIT CHOISI"
+
+#: includes/partials/pickup/relay.php:69
+msgid "Display on map"
+msgstr "Afficher sur la carte"
+
+#: includes/partials/pickup/relay.php:61
+#: public/partials/pickup/pick_up_info.php:12
+msgid "Opening hours"
+msgstr "Heures d’ouverture"
+
+#: includes/partials/pickup/relay.php:15
+#: public/partials/pickup/pick_up_info.php:27
+msgid "AT %dm"
+msgstr "A %dm"
+
+#: admin/lpc_settings_tab.php:878
+msgid "Your Colissimo credentials are incorrect, you won't be able to generate labels or show the pickup map to your customers."
+msgstr "Vos idendifiants Colissimo sont incorrects, vous ne pourrez pas générer d’étiquette ou afficher la carte des points de retrait à vos clients."
+
+#: admin/lpc_settings_tab.php:859
+msgid "Please enter your Colissimo credentials to be able to generate labels and show the pickup map."
+msgstr "Veuillez entrer vos identifiants Colissimo pour pouvoir générer des étiquettes et afficher la carte des points de retrait."
+
+#: admin/lpc_settings_tab.php:823
+msgid "Valid Colissimo credentials"
+msgstr "Identifiants Colissimo valides"
+
+#: admin/lpc_settings_tab.php:775
+msgid "The packaging weight you configured is high, the shipping methods may not show up on your store if the packaging weight + the cart weight are greater than 30kg."
+msgstr "Le poids de l’emballage que vous avez configuré est élevé, les méthodes d’expédition peuvent ne pas s’afficher sur votre boutique si le poids de l’emballage + le poids du panier dépassent 30kg."
+
+#: includes/label/lpc_label_generation_payload.php:887
+msgid "The shipping costs must not be free for the customs declaration to be valid, you can modify it manually by activating the Edit prices and weights option."
+msgstr "Les frais de livraison ne doivent pas être gratuits pour que la déclaration de douanes soit valide, vous pouvez le modifier manuellement en activant l’option Modifier les prix et les poids."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:311
+msgid "Other"
+msgstr "Autre"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:310
+msgid "Document"
+msgstr "Document"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:309
+msgid "Commercial shipment"
+msgstr "Envoi commercial"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:308
+msgid "Commercial sample"
+msgstr "Echantillon commercial"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:307
+msgid "Gift"
+msgstr "Cadeau"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:301
+msgid "Customs category"
+msgstr "Catégorie de nature des envois"
+
+#: includes/label/lpc_label_generation_payload.php:1112
+msgid "The Postcode / ZIP must be set in the Addressee address!"
+msgstr "Le code postal doit être valué dans l’adresse de destinataire !"
+
+#: includes/label/lpc_label_generation_payload.php:1106
+msgid "The Country / State must be set in the Addressee address!"
+msgstr "Le pays doit être valué dans l’adresse de destinataire !"
+
+#: includes/label/lpc_label_generation_payload.php:1100
+msgid "The address line 1 must be set in the Addressee address!"
+msgstr "L’adresse ligne 1 doit être valuée dans l’adresse de destinataire !"
+
+#: includes/label/lpc_label_generation_payload.php:1094
+msgid "The name of the company or (firstname + lastname) must be set in the addressee's address!"
+msgstr "Le nom du magasin ou (Prénom + Nom de famille) doit être valué dans l’adresse du destinataire !"
+
+#: includes/label/lpc_label_generation_payload.php:1079
+msgid "The city must be set in the Origin address!"
+msgstr "La ville doit être valuée dans l’adresse d’origine !"
+
+#: includes/label/lpc_label_generation_payload.php:1073
+msgid "The Postcode / ZIP must be set in the Origin address!"
+msgstr "Le code postal doit être valué dans l’adresse d’origine !"
+
+#: includes/label/lpc_label_generation_payload.php:1067
+msgid "The Country / State must be set in the Origin address!"
+msgstr "Le pays doit être valué dans l’adresse d’origine !"
+
+#: includes/label/lpc_label_generation_payload.php:1061
+msgid "The address line 1 must be set in the Origin address!"
+msgstr "L’adresse ligne 1 doit être valuée dans l’adresse d’origine !"
+
+#: includes/label/lpc_label_generation_payload.php:1055
+msgid "The name of your store company must be set in Origin address!"
+msgstr "Le nom de votre magasin doit être valué dans l’adresse d’origine !"
+
+#: includes/label/lpc_label_generation_payload.php:1045
+msgid "You must specify the name of your store company in the Origin address!"
+msgstr "Vous devez renseigner le nom de votre magasin dans l’adresse d’origine !"
+
+#: includes/label/lpc_label_generation_payload.php:1376
+msgid "All labels have already been generated. To generate a new label, please uncheck the multi-parcels shipping."
+msgstr "Toutes les étiquettes ont déjà été générées. Pour générer une nouvelle étiquette, veuillez décocher l’envoi en multi-colis."
+
+#: includes/label/lpc_label_generation_payload.php:1372
+msgid "Incorrect number of parcels"
+msgstr "Nombre de colis incorrect"
+
+#: admin/partials/shipping/shipping_rates_table.php:259
+msgid "It is restricted to commercial shipments between 160€ and 1050€ included."
+msgstr "Il est réservé aux envois commerciaux entre 160€ et 1050€ inclus."
+
+#: admin/partials/shipping/shipping_rates_table.php:5
+msgid "The file you import must be a CSV with the columns min_weight, max_weight, min_price, max_price, shipping_class, price"
+msgstr "Le fichier que vous importez doit obligatoirement un CSV avec les colonnes min_weight, max_weight, min_price, max_price, shipping_class, price"
+
+#: admin/partials/shipping/shipping_rates_table.php:74
+msgid "Export"
+msgstr "Exporter"
+
+#: admin/partials/shipping/shipping_discount_table.php:25
+msgid "Add discount"
+msgstr "Ajouter une réduction"
+
+#: admin/partials/shipping/shipping_discount_table.php:17
+msgid "Discount in precentage"
+msgstr "Réduction en pourcentage"
+
+#: admin/partials/shipping/shipping_discount_table.php:14
+msgid "Number of products"
+msgstr "Nombre de produits"
+
+#: admin/partials/shipping/shipping_discount_table.php:6
+msgid "Shipping discount"
+msgstr "Réduction sur la livraison"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:346
+msgid "All labels have been generated."
+msgstr "Toutes les étiquettes ont été générées."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:343
+msgid "If you made a mistake or if you want to change the total number of parcels, you can delete generated labels."
+msgstr "Si vous avez fait une erreur ou si vous souhaitez changer le nombre total de colis, vous pouvez supprimer les étiquettes générées."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:341
+msgid "Parcel n°%1$s / %2$s"
+msgstr "Colis n°%1$s/%2$s"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:332
+msgid "Number of parcels:"
+msgstr "Nombre de colis :"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:320
+msgid "If you want your client to receive all the parcels at the same time, activate this option and specify the exact number of parcels."
+msgstr "Si vous souhaitez que votre client reçoive tous les colis en même temps, activez cette option et donnez le nombre exact de colis."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:318
+msgid "Use the multi-parcels shipping"
+msgstr "Utiliser l’envoi en multi-colis"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:287
+msgid "Choose an amount"
+msgstr "Choisir un montant"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:280
+msgid "Personalized amount of insurance:"
+msgstr "Montant personnalisé de l’assurance :"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:26
+msgid "Follower parcel"
+msgstr "Colis suiveur"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:25
+msgid "Master parcel"
+msgstr "Colis maître"
+
+#: admin/bordereau/lpc_bordereau_creation_table.php:111
+#: admin/orders/lpc_orders_table.php:205
+msgid "M j, Y"
+msgstr "M j, A"
+
+#: admin/orders/lpc_orders_table.php:192 admin/orders/lpc_orders_table.php:865
+msgid "The label couldn't be generated: %s"
+msgstr "L’étiquette n’a pas pu être générée : %s"
+
+#: admin/labels/deletion/lpc_label_outward_delete_action.php:96
+msgid "You cannot delete this label because the label %s is bound to it."
+msgstr "Vous ne pouvez pas supprimer cette étiquette car l’étiquette %s lui est liée."
+
+#: admin/init.php:316 admin/shipping/lpc_shipping_rates.php:188
+msgid "Error while saving imported rates"
+msgstr "Une erreur est survenue lors de l’import des frais"
+
+#: admin/init.php:315
+msgid "Please select a file"
+msgstr "Veuillez sélectionner un fichier"
+
+#: public/pickup/lpc_pickup_selection.php:297
+msgid "The mobile number for a Belgian destination must start with +324 and be 12 characters long. For example +324XXXXXXXX"
+msgstr "Le numéro de mobile pour une destination Belge doit commencer par +324 et être long de 12 caractères. Par exemple +324XXXXXXXX"
+
+#: includes/shipping/lpc_shipping_methods.php:79
+msgid "Colissimo International - DDP Option"
+msgstr "Colissimo International - Option DDP"
+
+#: includes/shipping/lpc_abstract_shipping.php:94
+msgid "If enabled, delivery will be free, even if the other items in the cart do not have one of the free shipping classes above"
+msgstr "Si activé, la livraison sera gratuite même si les autres produits du panier n’ont pas une des classes d’expédition gratuite ci-dessus"
+
+#: includes/shipping/lpc_abstract_shipping.php:92
+msgid "Free if at least one item in the cart has one of the free shipping classes above"
+msgstr "Gratuit si au moins un des produits du panier a une des classes d’expédition gratuite ci-dessus"
+
+#: includes/label/lpc_label_generation_payload.php:578
+msgid "Order %1$s is insured up to %2$s euros, this is the maximum amount for parcels delivered with %3$s shipping method"
+msgstr "La commande %1$s est assurée à la hauteur de %2$s euros, c’est le montant maximum pour les colis livrés avec la méthode d’expédition %3$s"
+
+#: includes/label/lpc_label_generation_payload.php:543
+msgid "Order %s: insurance is not available for this country"
+msgstr "Commande %s : l’assurance n’est pas disponible pour ce pays"
+
+#: admin/partials/devtool/capabilities_import_export.php:22
+msgid "Import"
+msgstr "Importer"
+
+#: admin/partials/devtool/capabilities_import_export.php:19
+msgid "Import capabilities by country file"
+msgstr "Importer le fichier des permissions par pays"
+
+#: admin/partials/devtool/capabilities_import_export.php:11
+#: admin/partials/devtool/capabilities_import_export.php:15
+msgid "Export %s file"
+msgstr "Exporter le fichier : %s"
+
+#: admin/partials/devtool/capabilities_import_export.php:8
+msgid "Export capabilities by country to CSV"
+msgstr "Exporter le fichier de capacités par pays au format CSV"
+
+#: admin/partials/devtool/capabilities_import_export.php:6
+msgid "Import / export capabilities per country"
+msgstr "Importer/exporter les capacités par pays"
+
+#: admin/orders/lpc_woo_orders_table_bulk_actions.php:162
+msgid "Shipping method changed to %1$s for %2$d orders."
+msgstr "Méthode d’expédition changée pour %1$s sur %2$d commandes."
+
+#: admin/orders/lpc_woo_orders_table_bulk_actions.php:131
+msgid "Shipping method changed to %s with bulk edit."
+msgstr "Méthode d’expédition changée pour %s avec une action de masse"
+
+#: admin/orders/lpc_woo_orders_table_bulk_actions.php:114
+msgid "The order #%d was made to be shipped to a relay point, make sure to change its shipping address!"
+msgstr "La commande #%d était prévue pour être expédiée vers un point de retrait, assurez-vous de changer son adresse d’expédition !"
+
+#: admin/orders/lpc_woo_orders_table_bulk_actions.php:83
+msgid "The order #%1$d cannot be shipped with %2$s"
+msgstr "La commande #%1$d ne peut pas être expédiée avec %2$s"
+
+#: admin/orders/lpc_woo_orders_table_bulk_actions.php:49
+msgid "Ship with: %s"
+msgstr "Expédier avec : %s"
+
+#: includes/shipping/lpc_expert_ddp.php:10
+msgid "Colissimo International - DDP option"
+msgstr "Colissimo International - Option DDP"
+
+#: includes/shipping/lpc_expert.php:10
+#: includes/shipping/lpc_shipping_methods.php:78
+msgid "Colissimo International"
+msgstr "Colissimo International"
+
+#: admin/lpc_settings_tab.php:673
+msgid "Support"
+msgstr "Support"
+
+#: public/checkout/lpc_ddp.php:66
+msgid "Please define a state / province"
+msgstr "Veuillez définir un état/une province"
+
+#: admin/orders/lpc_woo_orders_table_bulk_actions.php:40
+#: includes/shipping/lpc_sign_ddp.php:10
+msgid "Colissimo with signature - DDP option"
+msgstr "Colissimo avec signature - Option DDP"
+
+#: includes/shipping/lpc_shipping_methods.php:83
+msgid "Colissimo with signature - DDP Option"
+msgstr "Colissimo avec signature - Option DDP"
+
+#: includes/shipping/lpc_abstract_shipping.php:182
+msgid "The current shipping method will not be displayed if one product in the cart has one of these shipping classes. This option takes precedence over the option Free shipping classes"
+msgstr "La méthode de livraison actuelle ne sera pas affichée si un produit du panier possède l’une de ces classes d’expédition. Cette option est prioritaire sur l’option Classes d’expédition gratuites"
+
+#: includes/shipping/lpc_abstract_shipping.php:180
+msgid "Excluded shipping classes"
+msgstr "Classes d’expédition exclues"
+
+#: includes/shipping/lpc_abstract_shipping.php:177
+msgid "These shipping classes qualify for free shipping"
+msgstr "Ces classes d’expédition bénéficient de la livraison gratuite"
+
+#: includes/shipping/lpc_abstract_shipping.php:175
+msgid "Free shipping classes"
+msgstr "Classes d’expédition gratuites"
+
+#: includes/shipping/lpc_abstract_shipping.php:67
+msgid "If enabled, rates calculation for this shipping method will always be zero."
+msgstr "Si activé, les frais de livraisons seront toujours gratuit pour cette méthode."
+
+#: includes/shipping/lpc_abstract_shipping.php:65
+msgid "Always free?"
+msgstr "Toujours gratuit ?"
+
+#: includes/label/lpc_label_generation_payload.php:669
+msgid "Please enter the EORI code in the Colissimo configuration"
+msgstr "Veuillez entrer le code EORI dans la configuration Colissimo"
+
+#: includes/label/lpc_label_generation_payload.php:658
+msgid "Please enter the package dimensions"
+msgstr "Veuillez définir les dimensions du colis"
+
+#: includes/label/lpc_label_generation_payload.php:636
+msgid "Shipping state missing for label generation with this country"
+msgstr "Province de destination manquante pour la génération d’une étiquette pour ce pays"
+
+#: includes/label/email/templates/lpc_outward_label_generated.php:25
+#: includes/label/email/templates/plain/lpc_outward_label_generated.php:11
+msgid "Shipping address:"
+msgstr "Adresse de livraison :"
+
+#: includes/label/email/templates/lpc_outward_label_generated.php:20
+#: includes/label/email/templates/plain/lpc_outward_label_generated.php:10
+msgid "Tracking number: %s"
+msgstr "Numéro de suivi : %s"
+
+#: admin/partials/shipping/shipping_rates_table.php:266
+msgid "This shipping method lets you configure the \"Colissimo International - DDP Option\" shipping that is available and shown only for the following countries: Australia, Bahrain, Canada, China, Egypt, Hong Kong, Indonesia, Japan, Kuwait, Mexico, Oman, Philippines, Saudi Arabia, Singapore, South Africa, South Korea, Switzerland, Thailand, United Arab Emirates, United States (USA)."
+msgstr "Cette méthode de livraison vous permet de régler l’envoi \"Colissimo International - Option DDP\" qui est disponible et affichée uniquement pour les pays suivants : Afrique du Sud, Arabie Saoudite, Australie, Bahreïn, Canada, Chine, Corée du Sud, Égypte, Émirats Arabes Unis, États-Unis (USA), Hong Kong, Indonésie, Japon, Koweït, Mexique, Oman, Philippines, Singapour, Suisse, Thaïlande."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:562
+msgid "If you are a Privilege customer, contact your usual sales contact so that he can give you access to the section."
+msgstr "Si vous êtes client Privilège, contactez votre interlocuteur commercial habituel pour qu’il vous donne accès à la rubrique."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:560
+msgid "If you are a Facilité customer, go to your Colissimo space in the Collection section and make a subscription request."
+msgstr "Si vous êtes client Facilité, RDV sur votre espace Colissimo dans la rubrique Collecte et faites une demande de souscription."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:557
+msgid "To benefit from on-demand collection, you must have subscribed to the service from your Colissimo space."
+msgstr "Pour bénéficier de la collecte à la demande vous devez avoir souscrit au service depuis votre espace Colissimo."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:554
+#: admin/partials/orders/lpc_admin_order_banner.php:555
+msgid "Here is the link for %s"
+msgstr "Voici le lien pour %s"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:552
+msgid "To benefit from the collection, connect to your account %s and access the collection section to subscribe to the service."
+msgstr "Pour bénéficier de la collecte, connectez-vous à votre compte %s et accédez à la section collecte pour vous abonner au service."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:228
+msgid "The customs need a description of the package's content, in English."
+msgstr "La douane a besoin d’une description du contenu du colis, en Anglais."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:227
+msgid "English description"
+msgstr "Description en Anglais"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:214
+msgid "Package height (cm)"
+msgstr "Hauteur du colis (cm)"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:201
+msgid "Package width (cm)"
+msgstr "Largeur du colis (cm)"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:188
+msgid "Package length (cm)"
+msgstr "Longueur du colis (cm)"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:52
+msgid "Colissimo collection"
+msgstr "Collecte Colissimo"
+
+#: admin/orders/lpc_orders_table.php:858
+msgid "Generate inward label"
+msgstr "Générer l’étiquette retour"
+
+#: admin/orders/lpc_orders_table.php:186
+#: admin/orders/lpc_woo_orders_table_action.php:64
+msgid "Generate outward label"
+msgstr "Générer l’étiquette aller"
+
+#: admin/lpc_settings_tab.php:672
+msgid "DDP"
+msgstr "DDP"
+
+#: admin/lpc_settings_tab.php:671
+msgid "Custom"
+msgstr "Douanes"
+
+#: admin/lpc_settings_tab.php:667
+msgid "General"
+msgstr "Général"
+
+#: admin/labels/lpc_label_queries.php:323
+msgid "Do you confirm the deletion of bordereau?"
+msgstr "Confirmez-vous la suppression du bordereau ?"
+
+#: admin/labels/lpc_label_queries.php:322
+msgid "Do you confirm the creation of inward label?"
+msgstr "Confirmez-vous la création de l’étiquette de retour ?"
+
+#: admin/labels/lpc_label_queries.php:321
+msgid "Do you confirm the creation of outward label?"
+msgstr "Confirmez-vous la création de l’étiquette aller ?"
+
+#: admin/bordereau/lpc_bordereau_queries.php:57
+msgid "Print bordereau"
+msgstr "Imprimer bordereau"
+
+#: admin/bordereau/lpc_bordereau_queries.php:49
+msgid "Download bordereau"
+msgstr "Télécharger bordereau"
+
+#: admin/bordereau/lpc_bordereau_queries.php:44
+msgid "Delete bordereau"
+msgstr "Supprimer bordereau"
+
+#: admin/bordereau/lpc_bordereau_delete_action.php:72
+msgid "Bordereau n°%d deleted"
+msgstr "Bordereau n°%d supprimé"
+
+#: admin/bordereau/lpc_bordereau_delete_action.php:78
+msgid "Unable to delete bordereau n°%d"
+msgstr "Impossible de supprimer le bordereau n°%d"
+
+#: includes/label/lpc_inward_label_download.php:60
+#: includes/label/lpc_inward_label_download.php:128
+msgid "There has been an error while downloading the return label, please contact us for more information."
+msgstr "Il y a eu une erreur lors de la génération de l’étiquette retour, veuillez nous contacter pour plus d’information."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:418
+msgid "Insured"
+msgstr "Assuré"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:271
+msgid "Use Colissimo Insurance?"
+msgstr "Utiliser l’assurance Colissimo ?"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:266
+msgid "documentation"
+msgstr "documentation"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:265
+msgid "To determine if your package is non machinable you can visit this %s"
+msgstr "Pour déterminer si votre colis est hors norme, vous pouvez visiter cette %s"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:258
+msgid "The non-machinable option isn't available for this shipping method and destination country."
+msgstr "L’option non-mécanisable n’est pas disponible pour cette méthode d’envoi et pays de destination."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:255
+msgid "Non machinable package"
+msgstr "Colis hors norme"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:247
+msgid "Local postal service"
+msgstr "Service postal local"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:241
+msgid "Sending service"
+msgstr "Service d’envoi"
+
+#: admin/orders/lpc_orders_table.php:289
+msgid "Delete labels"
+msgstr "Supprimer toutes les étiquettes"
+
+#: admin/coupons/lpc_coupons_restrictions.php:17
+msgid "No method"
+msgstr "Aucune méthode"
+
+#: includes/lpc_update.php:65
+msgid "Every Fifteen Minutes"
+msgstr "Toutes les quinze minutes"
+
+#: admin/partials/pickup/relay_point_info_on_order.php:7
+msgid "Unknown"
+msgstr "Inconnu"
+
+#: admin/partials/pickup/relay_point_info_on_order.php:6
+msgid "Type"
+msgstr "Type"
+
+#: admin/partials/pickup/relay_point_info_on_order.php:2
+msgid "Relay point"
+msgstr "Point de retrait"
+
+#: admin/orders/lpc_orders_table.php:744
+msgid "Import tracking numbers"
+msgstr "Importer des numéros de suivi"
+
+#: admin/orders/lpc_orders_table.php:697
+msgid "The labels that you've selected are imported tracking numbers, you cannot print them"
+msgstr "Les étiquettes que vous avez séléctionnées sont des numéros de suivi importés, vous ne pouvez pas les télécharger"
+
+#: admin/orders/lpc_orders_table.php:637
+msgid "The labels that you've selected are imported tracking numbers, you cannot download them"
+msgstr "Les étiquettes que vous avez séléctionnées sont des numéros de suivi importés, vous ne pouvez pas les télécharger"
+
+#: admin/orders/lpc_orders_table.php:460
+msgid "Outward label not printed"
+msgstr "Étiquette aller non imprimée"
+
+#: admin/orders/lpc_orders_table.php:459
+msgid "Outward label printed"
+msgstr "Étiquette aller imprimée"
+
+#: admin/labels/lpc_label_queries.php:171
+msgid "You cannot do this action on imported tracking numbers"
+msgstr "Vous ne pouvez pas faire cette action sur un numéro de suivi importé"
+
+#: admin/labels/import/lpc_label_outward_import_action.php:170
+msgid "Could not insert tracking number for order(s): %s"
+msgstr "Import des numéros de suivi impossible pour les commande(s) suivante(s) : %s"
+
+#: admin/labels/import/lpc_label_outward_import_action.php:118
+msgid "Missing columns in the imported CSV"
+msgstr "Colonnes manquantes dans le fichier CSV"
+
+#: admin/labels/import/lpc_label_outward_import_action.php:82
+#: admin/shipping/lpc_shipping_rates.php:128
+msgid "The content of the file is empty"
+msgstr "Le contenu du fichier est vide"
+
+#: admin/labels/import/lpc_label_outward_import_action.php:50
+#: admin/shipping/lpc_shipping_rates.php:96
+msgid "File not found"
+msgstr "Fichier introuvable"
+
+#: admin/coupons/lpc_coupons_restrictions.php:25
+msgid "When the user will enter this coupon code, the following delivery methods won't be available."
+msgstr "Quand un utilisateur entrera ce code promo, les méthodes suivantes ne seront pas affichées"
+
+#: admin/coupons/lpc_coupons_restrictions.php:24
+msgid "Exclude shipping methods"
+msgstr "Exclure ces méthodes de livraison"
+
+#: public/partials/tracking/tracking_page.php:111
+msgid "Step number"
+msgstr "Numéro d’étape"
+
+#: public/partials/tracking/tracking_page.php:104
+msgid "Timeline"
+msgstr "Chronologie"
+
+#: includes/lpc_rest_api.php:121
+msgid "Unknown error"
+msgstr "Erreur inconnue"
+
+#: includes/lpc_order_statuses.php:47
+msgid "Colissimo Partial expedition <span class=\"count\">(%s)</span>"
+msgid_plural "Colissimo Partial expedition <span class=\"count\">(%s)</span>"
+msgstr[0] "Expédition partielle Colissimo <span class=\"count\">(%s)</span>"
+msgstr[1] "Expédition partielle Colissimo <span class=\"count\">(%s)</span>"
+
+#: includes/invoices/lpc_invoice_generate_action.php:73
+#: public/partials/order/return.php:13
+msgid "Product"
+msgstr "Produit"
+
+#: includes/invoices/lpc_invoice_generate_action.php:54
+msgid "[Order #%s]"
+msgstr "[Commande #%s]"
+
+#: includes/customs/lpc_customs_documents_api.php:122
+msgid "An error occurred when transmitting the file %1$s: %2$s"
+msgstr "Une erreur est survenue lors de la transmission du fichier %1$s : %2$s"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:547
+msgid "It is possible to send these documents through the parcel tracking tool or from here using the plugin."
+msgstr "Il est possible d’envoyer ces documents via l’outil de suivi de colis ou via l’extension à cet endroit."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:545
+msgid "In accordance with the customs regulation, it is necessary to provide documents related to the parcels for the customs."
+msgstr "Dans le cadre de la réglementation liée aux douanes, il est nécessaire de fournir des documents liés aux colis pour les douanes."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:536
+msgid "Submit the documents"
+msgstr "Soumettre les documents"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:533
+msgid "Add an other document"
+msgstr "Ajouter un autre document"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:47
+msgid "Customs documents"
+msgstr "Documents douaniers"
+
+#: admin/bordereau/lpc_bordereau_queries.php:43
+#: admin/bordereau/lpc_bordereau_queries.php:55
+#: admin/orders/lpc_orders_table.php:832
+#: admin/partials/orders/lpc_admin_order_banner.php:450
+msgid "Bordereau n°%d"
+msgstr "Bordereau n°%d"
+
+#: admin/orders/lpc_admin_order_banner.php:309
+msgid "Document type"
+msgstr "Type du document"
+
+#: admin/orders/lpc_admin_order_banner.php:308
+msgid "Other document"
+msgstr "Autre document"
+
+#: admin/orders/lpc_admin_order_banner.php:305
+msgid "Proof of delivery"
+msgstr "Preuve de livraison"
+
+#: admin/orders/lpc_admin_order_banner.php:304
+msgid "Picture"
+msgstr "Photo"
+
+#: admin/lpc_settings_tab.php:668 admin/orders/lpc_admin_order_banner.php:303
+msgid "Label"
+msgstr "Libellé"
+
+#: admin/orders/lpc_admin_order_banner.php:302
+msgid "Delivery certificate"
+msgstr "Attestation de livraison"
+
+#: admin/orders/lpc_admin_order_banner.php:301
+msgid "Unique administrative document"
+msgstr "Document administratif unique"
+
+#: admin/orders/lpc_admin_order_banner.php:300
+msgid "Compensation report"
+msgstr "Bilan d’indemnisation"
+
+#: admin/orders/lpc_admin_order_banner.php:299
+msgid "Parcel invoice"
+msgstr "Facture du colis"
+
+#: admin/orders/lpc_admin_order_banner.php:298
+msgid "Export license"
+msgstr "Licence d’exportation"
+
+#: admin/orders/lpc_admin_order_banner.php:297
+msgid "Customs declaration"
+msgstr "Déclaration pour les douanes"
+
+#: admin/orders/lpc_admin_order_banner.php:296
+msgid "Original certificate"
+msgstr "Certificat d’origine"
+
+#: admin/orders/lpc_admin_order_banner.php:295
+msgid "Custom clearance bordereau"
+msgstr "Bordereau de dédouanement"
+
+#: admin/orders/lpc_admin_order_banner.php:387
+#: includes/label/lpc_inward_label_download.php:82
+#: public/partials/order/return.php:1
+msgid "You need to select at least one item to generate a label"
+msgstr "Vous devez sélectionner au moins un article pour générer une étiquette"
+
+#: admin/orders/lpc_admin_order_banner.php:176
+msgid "This order is not shipped by Colissimo"
+msgstr "Cette commande n’est pas expédiée par Colissimo"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:399
+msgid "Inward labels"
+msgstr "Étiquettes retour"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:397
+msgid "Outward labels"
+msgstr "Étiquettes aller"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:387
+msgid "You don't have any label for this order. To generate one, please check the \"Labels generation\" tab"
+msgstr "Vous n’avez pas d’étiquettes pour cette commande. Vous pouvez en générer une dans l’onglet \"Génération d’étiquettes\""
+
+#: admin/partials/orders/lpc_admin_order_banner.php:380
+msgid "Generate"
+msgstr "Générer"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:377
+msgid "Outward and inward labels"
+msgstr "Étiquettes aller et de retour"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:376
+msgid "Inward label"
+msgstr "Étiquette retour"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:375
+msgid "Outward label"
+msgstr "Étiquette aller"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:180
+msgid "Total weight (items + packaging)"
+msgstr "Poids total (produits + emballage)"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:167
+#: admin/partials/settings/advanced_packaging.php:27
+#: admin/partials/settings/new_packaging.php:17
+msgid "Packaging weight (%s)"
+msgstr "Poids de l’emballage (%s)"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:131
+msgid "Shipping costs (%s)"
+msgstr "Frais de livraison (%s)"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:126
+msgid "Edit prices and weights"
+msgstr "Modifier les prix et les poids"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:123
+msgid "Editing prices and weights may create inconsistency between CN23 or labels and invoice. Edit these values only if you really need it."
+msgstr "L’édition des prix et des poids peut créer des incohérences entre les étiquettes ou le formulaire CN23 et la facture. Modifiez ces valeurs seulement si vous en avez vraiment besoin."
+
+#: admin/partials/orders/lpc_admin_order_banner.php:65
+msgid "Unit weight (%s)"
+msgstr "Poids unitaire (%s)"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:64
+#: includes/invoices/lpc_invoice_generate_action.php:74
+#: public/partials/order/return.php:14
+msgid "Quantity"
+msgstr "Quantité"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:63
+msgid "Unit price (%s)"
+msgstr "Prix unitaire (%s)"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:62
+msgid "Item"
+msgstr "Article"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:42
+msgid "Labels generation"
+msgstr "Génération d’étiquettes"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:38
+msgid "Labels listing"
+msgstr "Liste des étiquettes"
+
+#: includes/tracking/lpc_update_statuses_action.php:49
+msgid "The statuses update process has started. Depending of the numbers of orders you have, it may take a few minutes to update all statuses. You will find more information by checking logs."
+msgstr "Le processus de mise à jour des statuts a commencé. En fonction du nombre de commandes que vous avez, cela peut prendre plusieurs minutes de mettre à jour tous les statuts. Vous trouverez plus d’informations dans le fichier de log."
+
+#: includes/label/email/lpc_outward_label_generation_email.php:8
+msgid "An email is sent to the customer when the outward label or delivery docket is generated, depending of the option set in Colissimo Official configuration"
+msgstr "Un e-mail est envoyé au client lorsque l’étiquette aller ou le bordereau est généré, dépendant de l’option définie dans la configuration Colissimo Officiel"
+
+#: includes/label/email/lpc_outward_label_generation_email.php:7
+#: public/order/lpc_order_tracking.php:45
+msgid "Colissimo order tracking"
+msgstr "Suivi de commande Colissimo"
+
+#: includes/lpc_order_statuses.php:107
+msgid "Colissimo Ready to ship <span class=\"count\">(%s)</span>"
+msgid_plural "Colissimo Ready to ship <span class=\"count\">(%s)</span>"
+msgstr[0] "Colissimo Prêt à expédier <span class=\"count\">(%s)</span>"
+msgstr[1] "Colissimo Prêt à expédier <span class=\"count\">(%s)</span>"
+
+#: includes/lpc_order_statuses.php:92
+msgid "Colissimo Anomaly <span class=\"count\">(%s)</span>"
+msgid_plural "Colissimo Anomaly <span class=\"count\">(%s)</span>"
+msgstr[0] "Colissimo Anomalie <span class=\"count\">(%s)</span>"
+msgstr[1] "Colissimo Anomalie <span class=\"count\">(%s)</span>"
+
+#: includes/lpc_order_statuses.php:77
+msgid "Colissimo Delivered <span class=\"count\">(%s)</span>"
+msgid_plural "Colissimo Delivered <span class=\"count\">(%s)</span>"
+msgstr[0] "Colissimo Livré <span class=\"count\">(%s)</span>"
+msgstr[1] "Colissimo Livré <span class=\"count\">(%s)</span>"
+
+#: includes/lpc_order_statuses.php:62
+msgid "Colissimo In-Transit <span class=\"count\">(%s)</span>"
+msgid_plural "Colissimo In-Transit <span class=\"count\">(%s)</span>"
+msgstr[0] "Colissimo En transit <span class=\"count\">(%s)</span>"
+msgstr[1] "Colissimo En transit <span class=\"count\">(%s)</span>"
+
+#: includes/shipping/lpc_abstract_shipping.php:78
+msgid "This controls the title which the user sees during checkout if the shipping methods is free. Leave empty to always use standard title."
+msgstr "Cela contrôle le titre que l’utilisateur voit lors du paiement si les méthodes d’expédition sont gratuites. Laissez vide pour toujours utiliser le titre standard."
+
+#: includes/shipping/lpc_abstract_shipping.php:76
+msgid "Title if free"
+msgstr "Titre si gratuit"
+
+#: admin/lpc_compatibility.php:142
+msgid "Colissimo shipping methods for WooCommerce : Our plugin is fully compatible with WordPress 5.6. If you have installed \"Enable jQuery Migrate Helper\" to use our plugin with WordPress 5.5, it's no longer required."
+msgstr "Méthodes d’expédition Colissimo pour WooCommerce : Notre extension est entièrement compatible avec WordPress 5.6. Si vous avez installé \"Activer jQuery Migrate Helper\" pour utiliser notre extension avec WordPress 5.5, il n’est plus nécessaire."
+
+#: includes/label/email/lpc_outward_label_generation_email.php:24
+msgid "[%s] Your order status changed"
+msgstr "[%s] Votre statut de commande a changé"
+
+#: admin/partials/orders/lpc_order_affect_methods.php:20
+msgid "No Colissimo shipping methods are available for this order"
+msgstr "Il n’y a pas de méthode d’expédition Colissimo disponible pour cette commande"
+
+#: admin/lpc_compatibility.php:77
+msgid "Colissimo shipping methods for WooCommerce : Our plugin may cause some errors in your website with the new WordPress version 5.5. To fix them, please download the plugin \"Enable jQuery Migrate Helper\" provided by the WordPress team at the following address: %s"
+msgstr "Méthodes d’expédition Colissimo pour WooCommerce : Notre extension peut provoquer des erreurs dans votre site web avec la nouvelle version 5.5 de WordPress. Pour les corriger, veuillez télécharger l’extension \"Enable jQuery Migrate Helper\" fourni par l’équipe WordPress à l’adresse suivante : %s"
+
+#: admin/lpc_compatibility.php:29
+msgid "We found that Colissimo Delivery Integration plugin is installed on your website. This plugin have some compatibility issues with the official Colissimo plugin. To avoid issues, please deactivate Colissimo Delivery Integration."
+msgstr "Nous avons détecté que le module Colissimo Delivery Integration soit installé sur votre site. Ce module est incompatible avec le module officiel Colissimo. Pour éviter les problèmes, merci de désactiver Colissimo Delivery Integration."
+
+#: admin/labels/deletion/lpc_label_outward_delete_action.php:155
+msgid "Inward label %s deleted"
+msgstr "Étiquette retour %s supprimée"
+
+#: admin/labels/deletion/lpc_label_inward_delete_action.php:100
+#: admin/labels/deletion/lpc_label_outward_delete_action.php:138
+msgid "Label %s deleted"
+msgstr "Étiquette %s supprimée"
+
+#: admin/labels/deletion/lpc_label_inward_delete_action.php:94
+#: admin/labels/deletion/lpc_label_outward_delete_action.php:119
+msgid "Unable to delete label %s"
+msgstr "Impossible de supprimer l’étiquette %s"
+
+#: admin/labels/lpc_label_queries.php:312
+msgid "Email Return Label"
+msgstr "Envoyer l’étiquette retour par e-mail"
+
+#: admin/labels/lpc_label_queries.php:307
+msgid "Print inward label"
+msgstr "Imprimer l’étiquette retour"
+
+#: admin/labels/lpc_label_queries.php:297
+msgid "Print outward label"
+msgstr "Imprimer l’étiquette aller"
+
+#: admin/labels/lpc_label_queries.php:287
+msgid "Download inward label"
+msgstr "Télécharger l’étiquette retour"
+
+#: admin/labels/lpc_label_queries.php:258
+msgid "Download outward label"
+msgstr "Télécharger l’étiquette aller"
+
+#: admin/labels/lpc_label_queries.php:234
+msgid "Delete inward label"
+msgstr "Supprimer l’étiquette retour"
+
+#: admin/labels/lpc_label_queries.php:227
+msgid "Delete outward label"
+msgstr "Supprimer l’étiquette aller"
+
+#: admin/orders/lpc_orders_table.php:511
+msgid "All order statuses"
+msgstr "Tous les statuts de commande"
+
+#: admin/bordereau/lpc_bordereau_creation_table.php:31
+#: admin/orders/lpc_orders_table.php:82 admin/orders/lpc_orders_table.php:436
+#: public/partials/tracking/tracking_page.php:22
+msgid "Shipping method"
+msgstr "Méthode de livraison"
+
+#: admin/orders/lpc_orders_table.php:355
+msgid "Reset"
+msgstr "Réinitialiser"
+
+#: admin/orders/lpc_orders_table.php:334
+msgid "Show filters"
+msgstr "Afficher les filtres"
+
+#: admin/orders/lpc_orders_table.php:88
+msgid "Inward"
+msgstr "Retour"
+
+#: admin/orders/lpc_orders_table.php:87
+msgid "Outward"
+msgstr "Aller"
+
+#: admin/orders/lpc_orders_table.php:86 admin/orders/lpc_orders_table.php:466
+msgid "Labels"
+msgstr "Libellés"
+
+#: admin/orders/lpc_orders_table.php:83 admin/orders/lpc_orders_table.php:507
+msgid "Order status"
+msgstr "Statut de la commande"
+
+#: admin/lpc_settings_tab.php:284 admin/lpc_settings_tab.php:305
+#: admin/lpc_settings_tab.php:317 admin/lpc_settings_tab.php:329
+msgid "Keep order status as it is"
+msgstr "Ne pas modifier le statut de commande"
+
+#: admin/lpc_settings_tab.php:273
+msgid "Disable"
+msgstr "Désactiver"
+
+#: admin/labels/lpc_label_queries.php:319
+msgid "Do you confirm the deletion of label?"
+msgstr "Confirmez-vous la suppression de l’étiquette ?"
+
+#: admin/labels/lpc_label_queries.php:318
+msgid "Do you confirm the deletion of label? All related inwards label will be deleted too"
+msgstr "Confirmez-vous la suppression de l’étiquette ? Les étiquettes retours liées seront aussi supprimées"
+
+#: includes/lpc_update.php:318
+msgid "Thanks for updating Colissimo Official plugin to version %s. This version needs to modify the database structure and it will take a few minutes. While the migration is being done, you can use the plugin as usual but you won't be able to see the labels in the Colissimo listing. Please contact the Colissimo support if they are still not visible in a few hours."
+msgstr "Merci d’avoir mis à jour l’extension Colissimo Officiel vers la version %s. Cette version requiert une modification de notre structure de base de données et cela va prendre quelques minutes. Pendant la migration, vous pouvez utiliser l’extension sans problème, mais vous ne pourrez pas voir les étiquettes de livraisons dans le listing Colissimo. Si vous ne voyez toujours pas les étiquettes après quelques heures, merci de contacter le support Colissimo."
+
+#: includes/lpc_update.php:150
+msgid "Colissimo Official plugin: the labels migration is done!"
+msgstr "Plugin Colissimo Officiel : la migration des étiquettes est terminée !"
+
+#: includes/lpc_update.php:61
+msgid "Every Fifteen Seconds"
+msgstr "Toutes les quinzes secondes"
+
+#: admin/partials/shipping/shipping_rates_table.php:217
+#: admin/partials/shipping/shipping_rates_table.php:279
+msgid "All products"
+msgstr "Tous les produits"
+
+#: admin/partials/shipping/shipping_rates_table.php:37
+msgid "Shipping class"
+msgstr "Classe d’expédition"
+
+#: admin/partials/shipping/shipping_rates_table.php:33
+msgid "To cart price"
+msgstr "Jusqu’au prix panier"
+
+#: admin/partials/shipping/shipping_rates_table.php:26
+#: admin/partials/shipping/shipping_rates_table.php:34
+msgid "Excluded"
+msgstr "Exclus"
+
+#: admin/partials/shipping/shipping_rates_table.php:25
+msgid "To weight"
+msgstr "Jusqu’au poids"
+
+#: admin/partials/shipping/shipping_rates_table.php:22
+#: admin/partials/shipping/shipping_rates_table.php:30
+msgid "Included"
+msgstr "Inclus"
+
+#: admin/orders/lpc_admin_order_affect.php:96
+#: admin/orders/lpc_admin_order_affect.php:103
+#: admin/partials/orders/lpc_order_affect_methods.php:47
+msgid "Please select a shipping method"
+msgstr "Veuillez choisir une méthode de livraison"
+
+#: admin/partials/orders/lpc_order_affect_methods.php:3
+msgid "Click here to ship this order with Colissimo"
+msgstr "Cliquer ici pour expédier cette commande avec Colissimo"
+
+#: includes/label/lpc_label_generation_payload.php:647
+#: public/checkout/lpc_ddp.php:57 public/pickup/lpc_pickup_selection.php:257
+msgid "Please define a mobile phone number for SMS notification tracking"
+msgstr "Veuillez définir un numéro de téléphone portable pour les notifications de suivi par SMS"
+
+#. Description of the plugin
+#: index.php
+msgid "This extension gives you the possibility to use the Colissimo shipping methods in WooCommerce"
+msgstr "Cette extension vous donne la possibilité d’utiliser les modes de livraison Colissimo dans WooCommerce"
+
+#. Plugin Name of the plugin
+#: index.php
+msgid "Colissimo shipping methods for WooCommerce"
+msgstr "Modes de livraison Colissimo pour WooCommerce"
+
+#: includes/pick_up/lpc_generate_relays_payload.php:138
+msgid "The international option can't be enabled if the country destination is France"
+msgstr "L’option internationale ne peut pas être activée si le pays de destination est la France"
+
+#: includes/pick_up/lpc_generate_relays_payload.php:134
+msgid "Shipping date required to get relay points"
+msgstr "La date d’expédition est requise pour les points de retrait"
+
+#: includes/pick_up/lpc_generate_relays_payload.php:128
+msgid "Country code required to get relay points"
+msgstr "Le code pays est requis pour les points de retrait"
+
+#: includes/pick_up/lpc_generate_relays_payload.php:124
+msgid "City required to get relay points"
+msgstr "La ville est requise pour les points de retrait"
+
+#: includes/pick_up/lpc_generate_relays_payload.php:120
+msgid "Zipcode required to get relay points"
+msgstr "Le code postal est requis pour les points de retrait"
+
+#: includes/pick_up/lpc_generate_relays_payload.php:113
+msgid "Login and password required to get relay points"
+msgstr "Un identifiant et un mot de passe sont requis pour récupérer les points de retrait"
+
+#: includes/lpc_modal.php:59 includes/lpc_modal.php:73
+msgid "Apply"
+msgstr "Appliquer"
+
+#: includes/label/lpc_label_generation_outward.php:147
+msgid "Order %s : Outward label was not generated:"
+msgstr "Commande %s : L’étiquette aller n’a pas été générée :"
+
+#: includes/label/lpc_label_generation_outward.php:172
+msgid "Order %s : Outward label generated"
+msgstr "Commande %s : Étiquette aller générée"
+
+#: includes/label/lpc_label_generation_inward.php:191
+#: includes/label/lpc_label_generation_outward.php:293
+msgid "Not allowed for this destination"
+msgstr "Non autorisé pour cette destination"
+
+#: includes/label/lpc_label_generation_outward.php:105
+msgid "Order %s: Outward label was not generated:"
+msgstr "Commande %s : L’étiquette aller n’a pas été générée :"
+
+#: includes/label/lpc_label_generation_inward.php:138
+msgid "Order %s: Inward label generated"
+msgstr "Commande %s : Étiquette retour générée"
+
+#: includes/label/email/lpc_inward_label_email_manager.php:91
+msgid "Label was not sent"
+msgstr "L’étiquette n’a pas été envoyée"
+
+#: includes/label/email/lpc_inward_label_email_manager.php:86
+msgid "Label sent"
+msgstr "Étiquette envoyée"
+
+#: includes/label/email/templates/plain/lpc_outward_label_generated.php:9
+msgid "You can follow up your order here:"
+msgstr "Vous pouvez suivre votre commande ici :"
+
+#: admin/partials/orders/lpc_admin_order_banner.php:15
+#: includes/label/email/templates/lpc_outward_label_generated.php:14
+msgid "here"
+msgstr "ici"
+
+#: includes/label/email/templates/lpc_outward_label_generated.php:13
+msgid "You can follow up your order"
+msgstr "Vous pouvez suivre votre commande"
+
+#: includes/label/email/templates/lpc_outward_label_generated.php:11
+#: includes/label/email/templates/plain/lpc_outward_label_generated.php:8
+msgid "Your order #%s is being prepared and will soon be taken care of for shipping."
+msgstr "Votre commande #%s est en cours de préparation et sera bientôt prise en charge pour la livraison."
+
+#: includes/label/email/templates/lpc_inward_label_generated.php:11
+#: includes/label/email/templates/plain/lpc_inward_label_generated.php:4
+msgid "The inward label for order #%s has been generated."
+msgstr "L’étiquette de retour pour la commande #%s a été générée"
+
+#: includes/label/email/templates/lpc_inward_label_generated.php:10
+#: includes/label/email/templates/lpc_outward_label_generated.php:10
+#: includes/label/email/templates/plain/lpc_inward_label_generated.php:3
+#: includes/label/email/templates/plain/lpc_outward_label_generated.php:7
+msgid "Hi %s,"
+msgstr "Bonjour %s,"
+
+#: includes/label/email/lpc_outward_label_generation_email.php:28
+msgid "Your order status changed"
+msgstr "Votre statut de commande a changé"
+
+#: includes/label/email/lpc_inward_label_generation_email.php:23
+msgid "[%s] Your inward label"
+msgstr "[%s] Votre étiquette de retour"
+
+#: includes/label/email/lpc_inward_label_generation_email.php:8
+msgid "An email is sent to the customer when the inward label is generated, if this option is set up"
+msgstr "Un e-mail est envoyé au client lorsque l’étiquette de retour est générée si cette option est activée"
+
+#: includes/label/lpc_label_generation_payload.php:1125
+msgid "The ProductCode used requires that a mobile number is set!"
+msgstr "Le ProductCode utilisé nécessite qu’un numéro de téléphone mobile soit fourni"
+
+#: includes/label/lpc_label_generation_payload.php:1118
+msgid "The city must be set in the Addressee address!"
+msgstr "La ville doit être valuée dans l’adresse de destinataire !"
+
+#: includes/label/lpc_label_generation_payload.php:1035
+msgid "The ProductCode used requires that a pickupLocationId is *not* set!"
+msgstr "Le Code produit utilisé requiert que le prickupLocationId ne soit *pas* valué !"
+
+#: includes/label/lpc_label_generation_payload.php:1028
+msgid "The ProductCode used requires that a pickupLocationId is set!"
+msgstr "Le Code produit utilisé requiert qu’un pickupLocationId soit valué."
+
+#: includes/label/lpc_label_generation_payload.php:303
+msgid "Weight cannot be negative!"
+msgstr "Le poids ne peut pas être négatif !"
+
+#: includes/partials/modal/modal.php:9
+msgid "Close modal panel"
+msgstr "Fermer la fenêtre modale"
+
+#: includes/shipping/lpc_nosign.php:11
+msgid "A signature won't be necessary on delivery"
+msgstr "Aucune signature nécessaire à la livraison"
+
+#: admin/orders/lpc_woo_orders_table_bulk_actions.php:32
+#: includes/shipping/lpc_nosign.php:10
+#: includes/shipping/lpc_shipping_methods.php:80
+msgid "Colissimo without signature"
+msgstr "Colissimo sans signature"
+
+#: includes/shipping/lpc_relay.php:11
+msgid "Delivery in a relay"
+msgstr "Livraison en point de retrait"
+
+#: includes/shipping/lpc_relay.php:10
+#: includes/shipping/lpc_shipping_methods.php:81
+msgid "Colissimo relay"
+msgstr "Colissimo relais"
+
+#: includes/shipping/lpc_expert.php:11 includes/shipping/lpc_expert_ddp.php:11
+msgid "For international delivery only"
+msgstr "Pour les livraisons à l’international seulement"
+
+#: includes/shipping/lpc_abstract_shipping.php:49
+msgid "This controls the title which the user sees during checkout."
+msgstr "Nom de la méthode de livraison que le client verra sur le tunnel de commande."
+
+#: includes/shipping/lpc_abstract_shipping.php:47
+msgid "Title"
+msgstr "Titre"
+
+#: includes/shipping/lpc_sign.php:11 includes/shipping/lpc_sign_ddp.php:11
+msgid "A signature will be necessary on delivery"
+msgstr "Une signature sera nécessaire à la livraison"
+
+#: admin/orders/lpc_woo_orders_table_bulk_actions.php:36
+#: includes/shipping/lpc_shipping_methods.php:82
+#: includes/shipping/lpc_sign.php:10
+msgid "Colissimo with signature"
+msgstr "Colissimo avec signature"
+
+#: includes/lpc_ajax.php:22
+msgid "Wrong ajax call type"
+msgstr "Mauvais type d’appel ajax"
+
+#: includes/lpc_ajax.php:19
+msgid "Unknown ajax call: %s"
+msgstr "Appel ajax inconnu : %s"
+
+#: includes/invoices/lpc_invoice_generate_action.php:149
+msgid "Shipping address"
+msgstr "Adresse de livraison"
+
+#: includes/invoices/lpc_invoice_generate_action.php:135
+msgid "Billing address"
+msgstr "Adresse de facturation"
+
+#: admin/settings/lpc_settings_logs_download.php:40 includes/lpc_logger.php:123
+msgid "The log file is empty"
+msgstr "Le fichier journal est vide"
+
+#: public/tracking/lpc_tracking_page.php:108
+msgid "Delivered"
+msgstr "Livré"
+
+#: public/tracking/lpc_tracking_page.php:92
+msgid "Not found... <a href=\"%s\">get back to the home page</a>."
+msgstr "Non trouvé... <a href=\"%s\">retour à l’accueil</a>."
+
+#: public/tracking/lpc_tracking_page.php:71
+msgid "An error occured while retrieving tracking info (%1$s [%2$u])... <a href=\"%3$s\">get back to the home page</a>."
+msgstr "Une erreur est survenue lors de la récupération des informations de suivi (%1$s [%2$u])... <a href=\"%3$s\">retour à l‘accueil</a>."
+
+#: admin/pickup/lpc_admin_pickup_web_service.php:209
+#: public/pickup/lpc_pickup_web_service.php:156
+#: public/pickup/lpc_pickup_web_service.php:235
+msgid "Error"
+msgstr "Erreur"
+
+#: admin/pickup/lpc_admin_pickup_web_service.php:137
+#: admin/pickup/lpc_admin_pickup_web_service.php:189
+#: public/pickup/lpc_pickup_web_service.php:163
+#: public/pickup/lpc_pickup_web_service.php:215
+msgid "No relay available"
+msgstr "Aucun point de retrait disponible"
+
+#: admin/pickup/lpc_admin_pickup_web_service.php:135
+#: public/pickup/lpc_pickup_web_service.php:161
+msgid "The web service returned 0 relay"
+msgstr "Le web service n’a trouvé aucun point de retrait"
+
+#: admin/pickup/lpc_admin_pickup_web_service.php:181
+#: public/pickup/lpc_pickup_web_service.php:208
+msgid "Choose this relay"
+msgstr "Choisir ce point de retrait"
+
+#: admin/orders/lpc_admin_order_affect.php:109
+#: admin/partials/orders/lpc_order_affect_methods.php:44
+#: public/pickup/lpc_pickup_selection.php:226
+#: public/pickup/lpc_pickup_selection.php:239
+msgid "Please select a pick-up point"
+msgstr "Veuillez choisir un point de retrait"
+
+#: public/order/lpc_return.php:233
+msgid "F j, Y"
+msgstr "j F Y"
+
+#: includes/partials/pickup/webservice.php:39
+#: includes/partials/pickup/widget.php:21
+msgid "Choose PickUp point"
+msgstr "Choisir le point de retrait"
+
+#: includes/partials/pickup/webservice.php:37
+#: includes/partials/pickup/widget.php:19
+msgid "Change PickUp point"
+msgstr "Changer le point de retrait"
+
+#: includes/partials/pickup/webservice_map.php:40
+msgid "Search"
+msgstr "Chercher"
+
+#: includes/partials/pickup/webservice_map.php:31
+msgid "Zipcode"
+msgstr "Code postal"
+
+#: public/partials/tracking/tracking_page.php:76
+msgid "Status Date"
+msgstr "Date du statut"
+
+#: public/partials/tracking/tracking_page.php:69
+msgid "Status history"
+msgstr "Historique des statuts"
+
+#: public/partials/tracking/tracking_page.php:56
+msgid "Change your shipping information and options"
+msgstr "Modifier votre livraison"
+
+#: admin/bordereau/lpc_bordereau_creation_table.php:27
+#: public/partials/tracking/tracking_page.php:37
+msgid "Tracking number"
+msgstr "Numéro de suivi"
+
+#: admin/lpc_settings_tab.php:670
+msgid "Shipping methods"
+msgstr "Méthodes d’envoi"
+
+#: public/partials/tracking/tracking_page.php:18
+msgid "Tracking information for order"
+msgstr "Information de suivis de la commande"
+
+#: public/partials/order/return_bal_address.php:55
+msgid "Check that this address is allowed for MailBox picking return"
+msgstr "Verifier que cette adresse est éligible au retour en boîte aux lettres."
+
+#: includes/partials/pickup/webservice_map.php:37
+#: public/partials/order/return_bal_address.php:45
+msgid "City"
+msgstr "Ville"
+
+#: public/partials/order/return_bal_address.php:37
+msgid "Zip code"
+msgstr "Code postal"
+
+#: admin/partials/settings/advanced_packaging.php:24
+#: admin/partials/settings/new_packaging.php:6
+#: public/partials/order/return_bal_address.php:21
+msgid "Name"
+msgstr "Nom"
+
+#: public/partials/order/return_bal_address.php:15
+msgid "You may change the address the return will be made from via the following fields:"
+msgstr "Vous pouvez changer l’adresse depuis laquelle le retour sera envoyé via les champs suivants :"
+
+#: public/partials/order/return_bal_address.php:6
+msgid "Your order was initially sent to the following address:"
+msgstr "Votre commande a été initiallement livrée à l’adresse suivante :"
+
+#: public/partials/order/return_bal_confirmation.php:51
+msgid "An error occured while confirming the mailBox pick-up."
+msgstr "AUne erreur est survenue lors de la confirmation du retour boîte aux lettres."
+
+#: public/partials/order/return_bal_confirmation.php:22
+msgid "Your return tracking number is:"
+msgstr "Votre numéro de suivi de retour est :"
+
+#: public/partials/order/return_bal_confirmation.php:19
+msgid "Your PickUp has been confirmed."
+msgstr "Votre retour boîte aux lettres a été confirmé."
+
+#: public/partials/order/return_bal_availability.php:42
+msgid "This address is not eligible for MailBox pick-up."
+msgstr "Cette adresse n’est pas éligible au retour en boîte aux lettres."
+
+#: public/partials/order/return_bal_availability.php:38
+msgid "Confirm pick-up"
+msgstr "Confirmer l’enlevement dans ma boîte aux lettres"
+
+#: public/partials/order/return_bal_availability.php:29
+msgid "Please confirm before today %1$s that you will put the parcel in the MailBox described previously, before the %2$s at %3$s."
+msgstr "Merci de confirmer avant aujourd’hui %1$s que vous déposerez le colis dans la boîte aux lettres décrite ci-dessus, avant le %2$s à %3$s."
+
+#: public/partials/order/return_bal_availability.php:6
+#: public/partials/order/return_bal_confirmation.php:6
+msgid "Address from which the return will be from:"
+msgstr "Adresse depuis laquelle le retour sera fait :"
+
+#: public/partials/order/return.php:44
+#: public/partials/order/return_bal_address.php:2
+#: public/partials/order/return_bal_availability.php:2
+#: public/partials/order/return_bal_confirmation.php:2
+msgid "MailBox picking return"
+msgstr "Déposer le colis en boîte aux lettres"
+
+#: admin/init.php:259
+msgid "Orders per page"
+msgstr "Commandes par page"
+
+#: admin/orders/lpc_orders_table.php:740
+msgid "Update Colissimo statuses"
+msgstr "Mettre à jour les statuts Colissimo"
+
+#: admin/orders/lpc_orders_table.php:738
+msgid "Colissimo Orders"
+msgstr "Commandes Colissimo"
+
+#: admin/orders/lpc_orders_table.php:642
+msgid "Click here to download your created label package"
+msgstr "Cliquez ici pour télécharger les étiquettes"
+
+#: admin/orders/lpc_orders_table.php:606
+msgid "Click here to download your created bordereau"
+msgstr "Cliquez ici pour télécharger le bordereau"
+
+#: admin/lpc_settings_tab.php:482 admin/lpc_settings_tab.php:486
+#: admin/lpc_settings_tab.php:540 admin/lpc_settings_tab.php:544
+#: admin/lpc_settings_tab.php:571 admin/lpc_settings_tab.php:575
+#: admin/orders/lpc_orders_table.php:535
+msgid "Access denied! (Security check failed)"
+msgstr "Accès refusé ! (Échec de la vérification)"
+
+#: admin/orders/lpc_orders_table.php:440
+msgid "All shipping methods"
+msgstr "Toutes les méthodes de livraison"
+
+#: admin/orders/lpc_orders_table.php:414
+msgid "All statuses"
+msgstr "Tous les statuts"
+
+#: admin/orders/lpc_orders_table.php:380
+msgid "All countries"
+msgstr "Tous les pays"
+
+#: admin/orders/lpc_orders_table.php:353
+msgid "Filter"
+msgstr "Filtrer"
+
+#: admin/orders/lpc_orders_table.php:458
+#: includes/label/email/lpc_inward_label_generation_email.php:7
+#: includes/label/email/lpc_inward_label_generation_email.php:27
+msgid "Inward label generated"
+msgstr "Étiquette retour générée"
+
+#: admin/orders/lpc_orders_table.php:457
+msgid "Outward label generated"
+msgstr "Étiquette aller générée"
+
+#: admin/orders/lpc_orders_table.php:456
+msgid "No label generated"
+msgstr "Aucune étiquette générée"
+
+#: admin/orders/lpc_orders_table.php:470
+msgid "All"
+msgstr "Tous"
+
+#: admin/orders/lpc_orders_table.php:283
+msgid "Print label information"
+msgstr "Imprimer les étiquettes de livraison"
+
+#: admin/orders/lpc_orders_table.php:284
+msgid "Print outward labels"
+msgstr "Imprimer l’étiquette aller"
+
+#: admin/orders/lpc_orders_table.php:285
+msgid "Print inward labels"
+msgstr "Imprimer l’étiquette retour"
+
+#: admin/orders/lpc_orders_table.php:278
+msgid "Generate outward labels"
+msgstr "Générer les étiquettes aller"
+
+#: admin/orders/lpc_orders_table.php:279
+msgid "Generate inward labels"
+msgstr "Générer les étiquettes retour"
+
+#: admin/orders/lpc_orders_table.php:274
+msgid "Download label information"
+msgstr "Télécharger les étiquettes de livraison"
+
+#: admin/orders/lpc_orders_table.php:293
+msgid "Generate bordereau"
+msgstr "Générer le bordereau"
+
+#: admin/partials/orders/lpc_order_affect_methods.php:53
+#: includes/partials/pickup/relay.php:71
+msgid "Choose"
+msgstr "Choisir"
+
+#: admin/bordereau/lpc_bordereau_history_table.php:30
+#: admin/partials/settings/advanced_packaging.php:52
+msgid "Actions"
+msgstr "Actions"
+
+#: admin/orders/lpc_orders_table.php:89
+#: admin/partials/orders/lpc_admin_order_banner.php:398
+msgid "Bordereau"
+msgstr "Bordereau"
+
+#: admin/orders/lpc_orders_table.php:409
+#: public/partials/tracking/tracking_page.php:40
+#: public/partials/tracking/tracking_page.php:79
+#: public/partials/tracking/tracking_page.php:114
+msgid "Status"
+msgstr "Statut"
+
+#: admin/bordereau/lpc_bordereau_creation_table.php:30
+#: admin/orders/lpc_orders_table.php:81 admin/orders/lpc_orders_table.php:374
+#: public/partials/order/return_bal_address.php:29
+msgid "Country"
+msgstr "Pays"
+
+#: admin/orders/lpc_orders_table.php:80
+#: includes/partials/pickup/webservice_map.php:24
+#: public/partials/order/return_bal_address.php:33
+msgid "Address"
+msgstr "Adresse"
+
+#: admin/orders/lpc_orders_table.php:79
+msgid "Customer"
+msgstr "Client"
+
+#: admin/orders/lpc_orders_table.php:78
+msgid "Date"
+msgstr "Date"
+
+#: admin/bordereau/lpc_bordereau_creation_table.php:26
+#: admin/orders/lpc_orders_table.php:76
+#: admin/partials/pickup/relay_point_info_on_order.php:4
+msgid "ID"
+msgstr "ID"
+
+#: admin/partials/shipping/shipping_discount_table.php:27
+#: admin/partials/shipping/shipping_rates_table.php:52
+msgid "Delete selected"
+msgstr "Supprimer la sélection"
+
+#: admin/partials/shipping/shipping_rates_table.php:49
+msgid "Add rate"
+msgstr "Ajouter une tranche"
+
+#: admin/partials/shipping/shipping_rates_table.php:40
+#: includes/invoices/lpc_invoice_generate_action.php:75
+msgid "Price"
+msgstr "Prix"
+
+#: admin/partials/shipping/shipping_rates_table.php:29
+msgid "From cart price"
+msgstr "À partir du prix du panier"
+
+#: admin/partials/shipping/shipping_rates_table.php:21
+msgid "From weight"
+msgstr "À partir du poids"
+
+#: admin/partials/shipping/shipping_rates_table.php:8
+msgid "Shipping rates"
+msgstr "Frais de livraison"
+
+#. Author URI of the plugin
+#: index.php
+msgid "https://www.colissimo.entreprise.laposte.fr/fr"
+msgstr "https://www.colissimo.entreprise.laposte.fr/fr"
+
+#. Author of the plugin
+#: index.php
+msgid "Colissimo"
+msgstr "Colissimo"

@@ -1,0 +1,33 @@
+{
+    "translation-revision-date": "2024-05-15 12:08+0530",
+    "generator": "WP-CLI\/2.10.0",
+    "source": "blocks\/build\/gift-coupon\/frontend.js",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "fr_FR",
+                "plural-forms": "nplurals=2; plural=(n != 1);"
+            },
+            "Message": [
+                "Message"
+            ],
+            "Congrats! Unlocked gift coupon(s) with your order!": [
+                "Bravo! Bon(s) cadeau(s) débloqué(s) avec votre commande !"
+            ],
+            "Claim your coupon(s) now!": [
+                "Réclamez votre(vos) coupon(s) maintenant !"
+            ],
+            "Send to me": [
+                "Me l’envoyer"
+            ],
+            "Gift to a friend": [
+                "COUPON CODE Bingo’Home à envoyer à un ami\/collègue"
+            ],
+            "Coupon recipient email": [
+                "E-mail du destinataire"
+            ]
+        }
+    }
+}

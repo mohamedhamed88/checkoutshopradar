@@ -1,0 +1,204 @@
+.wc-block-components-title.wc-block-components-title {
+    border: 0;
+    border-radius: 0;
+    font-size: 30px;
+    margin: 0;
+    padding: 0;
+    vertical-align: baseline;
+    color: #278EE5;
+    font-family: lato;
+    font-weight: 600;
+}
+.wc-block-components-checkout-step__description {
+    font-size: 16px;
+    line-height: 2;
+    margin: 0 0 16px;
+    color: #7E7E7E;
+    font-family: lato;
+    font-weight: 400;
+}
+.wc-block-components-radio-control .wc-block-components-radio-control__input:checked:before {
+    background: #278ee5;
+    border-radius: 50%;
+    content: "";
+    display: block;
+    height: .75em;
+    left: 50%;
+    margin: 0;
+    min-height: 12px;
+    min-width: 12px;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: .75em;
+}
+.wc-block-components-formatted-money-amount {
+    white-space: nowrap;
+    color: #278ee5;
+    font-family: lato;
+    font-weight: 700;
+    font-size: 18px;
+}
+.wc-block-components-radio-control__option {
+    color: inherit;
+    cursor: pointer;
+    display: block;
+    font-family: lato;
+    font-size: 16px;
+    font-style: inherit;
+    font-weight: 400;
+    letter-spacing: inherit;
+    line-height: inherit;
+    margin: 0 0 1em;
+    padding: 0 0 0 2.25em;
+    position: relative;
+    text-decoration: inherit;
+    text-transform: inherit;
+    color: #7E7E7E;
+}
+p.content {
+    font-size: 16px;
+    font-family: lato;
+    font-weight: 400;
+}
+label.p-FieldLabel.Label.Label--empty {
+    color: #278EE5;
+    font-size: 12px;
+    font-family: lato;
+    font-weight: 400;
+}
+.wc-block-components-checkbox {
+    color: black;
+    font-family: lato;
+    font-size: 16px !important;
+    font-style: inherit;
+    font-weight: 400;
+    letter-spacing: inherit;
+    line-height: inherit;
+    line-height: 1;
+    margin-top: 1em;
+    text-decoration: inherit;
+    text-transform: inherit;
+}
+.wc-block-checkout__terms.wc-block-checkout__terms--with-separator.wp-block-woocommerce-checkout-terms-block {
+    font-size: 17px;
+    font-family: lato;
+    font-weight: 400;
+}
+.wc-block-components-button:not(.is-link) {
+    align-items: center;
+    display: inline-flex;
+    height: 49px;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    transition: box-shadow .1s linear;
+    background-color: #278EE5;
+    font-size: 16px;
+    font-family: lato;
+    font-weight: 900;
+}
+.wc-block-components-order-summary .wc-block-components-order-summary__button-text {
+    font-weight: 700;
+    color: #278EE5;
+    font-family: lato;
+    font-size: 17px;
+}
+.wc-block-checkout__sidebar .wc-block-components-product-name {
+    color: black;
+    display: block;
+    flex-grow: 1;
+    font-size: 16px;
+    font-family: lato;
+    font-weight: 400;
+}
+.wc-block-components-order-summary .wc-block-components-order-summary-item__description .wc-block-components-product-metadata, .wc-block-components-order-summary .wc-block-components-order-summary-item__description p {
+    line-height: 1.375;
+    margin-top: 8px;
+    font-size: 16px;
+    font-family: lato;
+    font-weight: 400;
+}
+span.wc-block-formatted-money-amount.wc-block-components-formatted-money-amount.wc-block-components-product-price__value.wc-block-components-order-summary-item__individual-price {
+    color: black;
+    font-family: lato;
+    font-size: 16px;
+    font-weight: 400;
+}
+.wc-block-components-panel__button[aria-expanded=true] {
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    color: #278EE5;
+    font-size: 16px;
+    font-family: lato;
+    font-weight: 700;
+}
+.wc-block-components-totals-coupon__form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 0;
+    width: 100%;
+    font-family: lato;
+    font-size: 16px;
+    font-weight: 500;
+}
+.wc-block-components-totals-item__label {
+    flex-grow: 1;
+    font-size: 16px;
+    font-family: lato;
+    font-weight: 700;
+    color: #278EE5;
+}
+.wc-block-components-totals-item__description {
+    font-size: 16px;
+    width: 100%;
+    font-family: lato;
+    font-weight: 400;
+		color:#4E4E4E;
+}
+span.wc-block-components-shipping-address {
+    font-family: lato;
+    color: black;
+    font-weight: 400;
+}
+span.wc-block-formatted-money-amount.wc-block-components-formatted-money-amount.wc-block-components-totals-footer-item-tax-value {
+    font-size: 22px;
+}
+.wc-block-components-totals-coupon .wc-block-components-panel__button {
+    margin-top: 0;
+    padding-top: 0;
+    color: #278ee5;
+    font-size: 16px;
+    font-family: lato;
+    font-weight: 700;
+}
+.wc-block-components-radio-control__label-group {
+    color: black;
+}
+.wc-block-components-address-form__address_2-toggle {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    font-family: lato;
+    font-size: 16px;
+    margin-top: 16px;
+    text-align: left;
+    width: 100%;
+}
+.wc-block-components-express-payment-continue-rule {
+    align-items: center;
+    display: flex;
+    margin: 36px 0 28px;
+    padding: 0 24px;
+    text-align: center;
+    font-family: lato;
+    font-size: 20px;
+}
+p.wp-block-site-title {
+    display: none;
+}
+.GooglePayButton--dark {
+    background-color: #278ee5 !important;
+}

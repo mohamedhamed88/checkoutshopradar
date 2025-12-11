@@ -1,0 +1,7 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.wc-block-components-radio-control__option:last-child {
+    margin-bottom: 0;
+    display: none;
+}</style>
+<!-- end Simple Custom CSS and JS -->
